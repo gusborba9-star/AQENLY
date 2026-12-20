@@ -1,0 +1,30 @@
+# AQENLY Initial Risk Register
+
+**Status:** initial qualitative register; owners and residual ratings must be assigned before launch.
+
+| ID | Risk | Impact | Initial mitigation / gate |
+|---|---|---|---|
+| R-01 | Five Workspaces create excessive breadth and shallow workflows | High | One shared core; explicit end-to-end acceptance per Workspace; no decorative completion |
+| R-02 | Mastery/readiness scores imply more certainty than evidence supports | High | Transparent baseline, uncertainty, calibration, conservative release gate |
+| R-03 | Copyright or source terms prohibit commercial collection/use | Critical | Source registry, rights review, no unclear ingestion/redistribution |
+| R-04 | Public repository exposes implementation or operational details | High | No secrets/data; review public commits; private sensitive material; define IP disclosure policy |
+| R-05 | Learner or institutional data crosses authorization boundaries | Critical | Threat model, tenant matrix, RLS/equivalent, negative tests, security review |
+| R-06 | Minors use product without adequate age and privacy controls | Critical | Define age policy, legal basis, guardian/educator roles and safeguards before onboarding minors |
+| R-07 | AI produces incorrect questions, explanations, or extracted requirements | High | Provenance, schema validation, evaluations, human review by risk |
+| R-08 | AI costs exceed subscription economics | High | Task-level metering, quotas, model routing, budgets, contribution-margin gates |
+| R-09 | Regulatory or notice data becomes stale | High | Source freshness, official verification, stale-state behavior, alerting |
+| R-10 | Cross-Workspace concept mapping falsely transfers mastery | High | Versioned mappings, equivalence types, confidence, fresh diagnostics |
+| R-11 | Product scope expands before demand is validated | High | Prioritization by learner outcome, staged depth, evidence gates |
+| R-12 | Vendor lock-in or operational complexity impairs delivery | Medium/High | Modular boundaries, portability review, avoid premature microservices |
+| R-13 | Weak item quality undermines diagnostics and mastery | High | Question lifecycle, provenance, calibration, reporting and correction |
+| R-14 | Plans overfit to estimated study time or unrealistic schedules | Medium/High | Feasibility checks, learner feedback, scenario disclosure |
+| R-15 | Public launch lacks recovery, monitoring, or incident readiness | Critical | Release gate for backups, restore drills, observability, incident runbooks |
+
+## Required follow-up
+
+Before production:
+- assign an accountable owner to every Critical/High risk;
+- record likelihood, impact, inherent and residual ratings;
+- identify early-warning indicators;
+- link mitigations to roadmap items and acceptance evidence;
+- review after architecture, legal, and threat-model assessments.
