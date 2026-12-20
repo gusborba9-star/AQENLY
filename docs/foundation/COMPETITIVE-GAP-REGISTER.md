@@ -95,3 +95,86 @@ The matrix must distinguish:
 ## 7. Release rule
 
 A differentiator is not complete until its outcome metric, baseline, target, test method, instrumentation, failure state, and cost envelope are defined. If no credible advantage is found, implement parity only when necessary for a complete learner journey.
+
+## 8. Initial competitor evidence review — 20 December 2026
+
+This is a bounded public-source review, not a complete product teardown. It records what was verifiable from official pages and public user discussions. Features not mentioned below may exist elsewhere in the product.
+
+### Qconcursos
+
+Official public product material describes:
+- the MétodoQ connecting theory, practice, revision, and orientation;
+- more than 2.1 million commented answer keys;
+- performance by subject/topic, an exam-syllabus X-ray, historical frequency, and weekly evolution;
+- a “revisão no tempo certo” capability;
+- a free tier with 10 questions/day and paid tiers with different depth of orientation;
+- an advanced tier with weekly error notebook/simulation and an Elite tier with live group mentoring.
+
+Sources:
+- https://www.qconcursos.com/l/estude-para-concursos
+- https://suporte.qconcursos.com/pt-BR/articles/12633533-guia-dos-planos-do-qconcursos
+
+**Implication:** AQENLY cannot claim that planning, revision, performance analytics, error notebooks, or syllabus analysis are absent from the market. The opportunity is to test whether AQENLY can connect these elements to a traceable requirement model, calibrated mastery/retention, document amendments, cross-Workspace learner memory, and transparent uncertainty more rigorously.
+
+### Gran
+
+Official help material documents:
+- scheduled original simulations designed around exam-board style and previously applied exams;
+- custom simulations assembled from the question bank using subject, board, role, exam, and topic filters;
+- performance charts/reports;
+- a review center with flashcards, mind maps, fixed exercises, summaries, and transcripts;
+- personalized course/exam recommendations and an exam-following feature listed in its help center.
+
+Sources:
+- https://grancursosonline.zendesk.com/hc/pt-br/articles/41109816183579-Como-funcionam-os-Simulados-da-plataforma-Gran
+- https://grancursosonline.zendesk.com/hc/pt-br/articles/42615111706651-Funcionalidades-do-App-Gran-Cursos-Online-tudo-o-que-voc%C3%AA-pode-fazer-no-celular-desktop-e-Smart-TV
+
+**Implication:** simulations, recommendation, revision resources, and exam tracking are not unique AQENLY territory. AQENLY should compete on the quality of the underlying learner model, the provenance and versioning of requirements, reliable change impact, and the closed loop from a diagnosed error to a verified later improvement.
+
+### Estratégia Concursos
+
+Official help material documents:
+- a question system with over two million registered questions;
+- teacher and video explanations;
+- question notebooks, custom simulations, filters, sharing notes, rankings, and printing;
+- Trilha Estratégica, described as a study plan combining theory, revision, exercises, and simulations;
+- product pages also advertise performance monitoring, strategic study materials, and exam maps.
+
+Sources:
+- https://atendimentoconcursos.estrategia.com/hc/pt-br/articles/13433212079255-O-que-%C3%A9-e-como-usar-o-Sistema-de-Quest%C3%B5es-do-Estrat%C3%A9gia-Concursos
+- https://atendimentoconcursos.estrategia.com/hc/pt-br/articles/360041805853-O-que-s%C3%A3o-e-como-funcionam-as-Trilhas-Estrat%C3%A9gicas
+- https://concursos.estrategia.com/
+
+**Implication:** question volume, teacher explanations, study trails, simulations, and performance monitoring are established competitive strengths. AQENLY should not attempt to win by promising a larger question bank or another generic study trail. It should integrate learner-owned and external materials with validated requirements and objective evidence of retained competency.
+
+## 9. Public user-feedback signals
+
+Public Reddit discussions show recurring preferences and trade-offs, not statistically representative conclusions:
+- some users combine one provider for theory/PDF/video with another for question practice;
+- some prefer question-centric products and report that long or dense course material can overwhelm their available study time;
+- users disagree materially about the best platform, indicating differences in learning style, content depth, price, and interface preference.
+
+Illustrative discussions:
+- https://www.reddit.com/r/concursospublicos/comments/1rdjugg/plataforma_de_quest%C3%B5es/
+- https://www.reddit.com/r/concursospublicos/comments/1ws45lc/qual_a_melhor_plataforma_para_estudar/
+- https://www.reddit.com/r/concursospublicos/comments/1vicikx/ol%C3%A1_pessoal_qual_%C3%A9_o_melhor_curso_para_concursos/
+
+Reclame Aqui is useful for support, billing, access, and cancellation signals, but its reputation score is not a direct measure of learning efficacy. For 01/06/2026–30/11/2026, the public profiles reported:
+- Estratégia: 8.8/10 consumer score, 90.1% resolved, 83.1% would do business again;
+- Gran: 8.2/10 consumer score, 92.5% resolved, 65.9% would do business again.
+
+Sources:
+- https://www.reclameaqui.com.br/empresa/estrategia-concursos/
+- https://www.reclameaqui.com.br/empresa/gran-concursos/
+
+These figures are time-window snapshots and may change. Do not infer causation, product quality, or learning outcomes from them.
+
+## 10. Revised competitive conclusions
+
+1. **Do not position AQENLY as the only platform with planning, adaptive revision, analytics, simulations, or AI.** Public product evidence disproves that broad claim.
+2. **The most defensible opportunity is integration with evidence integrity:** requirement version → source-backed knowledge map → diagnostic evidence → explainable plan → practice → error intervention → delayed retention/transfer → recalibrated readiness.
+3. **Support the learner's existing stack.** Allow the learner to bring PDFs, course notes, external materials, and personal resources. AQENLY should complement rather than force replacement of every course provider.
+4. **Win on learner efficiency, not content volume.** Measure time to mastery, durable retention, repeat-error reduction, plan recovery, and progress per hour.
+5. **Make complexity optional.** Expert controls may exist, but the default experience should recommend one clear next action and expose detail progressively.
+6. **Treat source trust as a product feature.** Current official requirements, historical patterns, generated questions, licensed material, and user uploads must remain visibly distinct.
+7. **Research remains open.** This review does not cover all plans, mobile flows, all five Workspaces, or every adjacent competitor. Before freezing the Exams strategy, conduct scripted hands-on tests of the leading platforms and add TEC Concursos and at least one broader learning product as benchmarks.
