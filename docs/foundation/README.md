@@ -4,6 +4,10 @@ These cross-cutting specifications govern all Workspaces and implementation doma
 
 - [Domain Model](DOMAIN-MODEL.md) — ownership, conceptual entities, knowledge mapping, versioning, evidence, and lifecycle.
 - [Logical Data Dictionary](LOGICAL-DATA-DICTIONARY.md) — canonical concepts, field semantics, cross-domain invariants, and physical-schema gate.
+- [Entity Relationships and Ownership](ENTITY-RELATIONSHIP-AND-OWNERSHIP.md) — cardinalities, aggregate ownership, write authority, consistency boundaries, and lifecycle.
+- [Tenancy and Authorization](TENANCY-AUTHORIZATION.md) — identity, ownership, memberships, scoped roles, sharing, and negative access tests.
+- [Resource Authorization Matrix](AUTHORIZATION-MATRIX.md) — actor/resource/action decisions, conditional grants, enforcement surfaces, and mandatory denial tests.
+- [Domain Contracts and Events](DOMAIN-CONTRACTS-AND-EVENTS.md) — command/query ownership, event envelopes, idempotency, concurrency, retries, and cross-domain workflows.
 - [Learning Intelligence](INTELLIGENCE-SPECIFICATION.md) — diagnostics, mastery, planning, revision, readiness, and empirical evaluation.
 - [Assessment Validation](ASSESSMENT-VALIDATION.md) — item quality, assessment validity, uncertainty, mastery evidence, and readiness policy.
 - [Document Intelligence](DOCUMENT-INTELLIGENCE.md) — secure ingestion, traceable extraction, version reconciliation, and quality evaluation.
@@ -11,7 +15,6 @@ These cross-cutting specifications govern all Workspaces and implementation doma
 - [Source Registry and Rights](SOURCE-REGISTRY-AND-RIGHTS.md) — source authority, collection permissions, commercial-use decisions, connector lifecycle, and takedowns.
 - [AI Governance](AI-GOVERNANCE.md) — task boundaries, provider independence, validation, privacy, permissions, and cost.
 - [Data Governance](DATA-GOVERNANCE.md) — data inventory, purpose limitation, retention, deletion, minors, and aggregate-data safeguards.
-- [Tenancy and Authorization](TENANCY-AUTHORIZATION.md) — identity, ownership, memberships, scoped roles, sharing, and negative access tests.
 - [Threat Model](THREAT-MODEL.md) — assets, trust boundaries, abuse cases, required controls, and security release gates.
 - [Competitive Gap Register](COMPETITIVE-GAP-REGISTER.md) — evidence protocol, competitor findings, differentiation hypotheses, and outcome metrics.
 - [Delivery Governance](DELIVERY-GOVERNANCE.md) — readiness, definition of done, change control, and release progression.

@@ -36,6 +36,9 @@ const requiredFiles = [
   "docs/foundation/README.md",
   "docs/foundation/DOMAIN-MODEL.md",
   "docs/foundation/LOGICAL-DATA-DICTIONARY.md",
+  "docs/foundation/ENTITY-RELATIONSHIP-AND-OWNERSHIP.md",
+  "docs/foundation/AUTHORIZATION-MATRIX.md",
+  "docs/foundation/DOMAIN-CONTRACTS-AND-EVENTS.md",
   "docs/foundation/INTELLIGENCE-SPECIFICATION.md",
   "docs/foundation/ASSESSMENT-VALIDATION.md",
   "docs/foundation/CONTENT-QUALITY.md",
@@ -98,7 +101,6 @@ for (const file of markdownFiles) {
 }
 
 // Basic pattern checks are a guardrail, not a substitute for GitHub secret scanning or a dedicated scanner.
-// Required-file assertions intentionally protect the product's agreed pre-implementation contracts.
 const secretPatterns = [
   /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/,
   /\bAKIA[0-9A-Z]{16}\b/,
@@ -148,6 +150,18 @@ const requiredWorkspaceSpecs = [
 ];
 for (const spec of requiredWorkspaceSpecs) {
   if (!workspaceIndex.includes(spec)) errors.push(`Workspace index is missing detailed specification link: ${spec}`);
+}
+
+const foundationIndex = fs.existsSync(path.join(root, "docs/foundation/README.md"))
+  ? fs.readFileSync(path.join(root, "docs/foundation/README.md"), "utf8")
+  : "";
+const requiredFoundationLinks = [
+  "ENTITY-RELATIONSHIP-AND-OWNERSHIP.md",
+  "AUTHORIZATION-MATRIX.md",
+  "DOMAIN-CONTRACTS-AND-EVENTS.md"
+];
+for (const spec of requiredFoundationLinks) {
+  if (!foundationIndex.includes(spec)) errors.push(`Foundation index is missing required specification link: ${spec}`);
 }
 
 if (errors.length) {

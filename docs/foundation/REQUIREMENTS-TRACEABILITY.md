@@ -16,7 +16,8 @@ Use stable IDs:
 - NFR-### non-functional requirement;
 - SEC-### security/privacy requirement;
 - AI-### AI quality/governance requirement;
-- DATA-### data/provenance requirement.
+- DATA-### data/provenance requirement;
+- INT-### domain integration/event requirement.
 
 IDs must not be reused. Retired requirements remain traceable with status and rationale.
 
@@ -37,8 +38,15 @@ These IDs establish the first traceability anchors. They are not yet implementat
 | WS-PRO-001 | Versioned certification framework and competency evidence | Professional Specification | Practical-vs-knowledge and issuer-status tests |
 | DATA-001 | Every extracted requirement/fact traceable to source version and source span | Document Intelligence | Field-level provenance tests |
 | DATA-002 | Data deletion/revocation propagates to derivatives and retrieval systems | Data Governance | Deletion propagation test suite |
-| SEC-001 | Deny-by-default user and tenant authorization across all data surfaces | Tenancy and Authorization; Threat Model | Cross-user/tenant negative test suite |
+| SEC-001 | Deny-by-default user and tenant authorization across all data surfaces | Tenancy and Authorization; Threat Model; Authorization Matrix | Cross-user/tenant negative test suite |
 | SEC-002 | Untrusted documents/retrieval cannot authorize tools or expose secrets | Threat Model; AI Governance | Prompt-injection and tool-abuse suite |
+| SEC-003 | Every protected resource has explicit owner, scope, classification, lifecycle, and policy | Logical Data Dictionary; Entity Relationships and Ownership | Entity inventory and policy-coverage audit |
+| SEC-004 | Authorization is consistent across database, storage, search, cache, workers, AI, exports, and notifications | Authorization Matrix; Threat Model | Cross-surface allow/deny integration suite |
+| SEC-005 | Membership/grant revocation invalidates dependent access within a measured window | Authorization Matrix; Tenancy and Authorization | Revocation tests across API, cache, search, storage and jobs |
+| DATA-004 | Aggregate ownership and cardinality preserve canonical domain write authority | Entity Relationships and Ownership | ERD review and cross-domain write-boundary tests |
+| INT-001 | Cross-domain commands/events are versioned, idempotent, traceable and authorization-safe | Domain Contracts and Events | Duplicate, out-of-order, retry and replay tests |
+| INT-002 | Canonical state and event publication cannot diverge on committed operations | Domain Contracts and Events | Transaction/outbox failure-injection tests |
+| INT-003 | Long-running workflows recover without duplicate external side effects | Domain Contracts and Events | Retry, dead-letter, replay and reconciliation tests |
 | AI-001 | AI outputs validated and versioned before becoming canonical state | AI Governance | Schema, evaluation, and regression tests |
 | AI-002 | Mastery/readiness expose evidence, uncertainty, and limitations | Assessment Validation | Calibration and insufficient-evidence tests |
 | NFR-001 | Critical journeys are accessible and responsive | Design System; Acceptance Matrix | Accessibility and breakpoint evidence |
