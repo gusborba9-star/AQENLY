@@ -12,11 +12,12 @@ Every Workspace must support:
 3. select or provide a versioned requirement set;
 4. complete a meaningful baseline diagnostic;
 5. receive a feasible, explainable plan;
-6. complete learning/practice activities;
-7. receive feedback and record errors;
+6. complete learning/practice activities with access to a guided pedagogical intervention;
+7. receive feedback and record errors with evidence and uncertainty;
 8. perform a revision or reassessment;
-9. see progress, evidence, uncertainty, and next recommended action;
-10. export or manage learner data and exercise privacy controls.
+9. verify understanding through at least one independent or novel application check, not only assisted correctness;
+10. see progress, evidence, uncertainty, and next recommended action;
+11. export or manage learner data and exercise privacy controls.
 
 ## Workspace-specific acceptance
 

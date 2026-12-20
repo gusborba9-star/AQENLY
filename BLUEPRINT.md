@@ -9,7 +9,7 @@
 
 AQENLY is a unified platform for learning, preparation, assessment, and competency development. It converts a learner's objective and the knowledge required to achieve it into a continuously adaptive cycle of diagnosis, planning, practice, feedback, revision, and evidence-based progress measurement.
 
-AQENLY must not be reduced to a question bank, course marketplace, static study schedule, document summarizer, or generic AI assistant. Its strategic value comes from connecting these capabilities through a persistent model of the learner and the knowledge being learned.
+AQENLY must not be reduced to a question bank, course marketplace, static study schedule, document summarizer, or generic AI assistant. Its strategic value comes from connecting these capabilities through a persistent model of the learner and the knowledge being learned. It must also provide a specialized pedagogical agent that actively teaches, diagnoses understanding, selects interventions, checks independent learning, and continuously adapts its instruction. AQENLY does not monetize access to generic answers that general-purpose models can already produce; it monetizes specialized learning intelligence, continuity, reliable execution, evidence, and measurable learner outcomes.
 
 **Core promise:** Transform any learning objective, examination, public notice, syllabus, or study material into focused daily practice, accurate feedback, intelligent revision, and measurable progress.
 
@@ -107,13 +107,29 @@ Reports mastery, retention, progress, recurring errors, practice quality, readin
 ### 5.6 Opportunity Engine
 Discovers and matches relevant examinations, admissions, certifications, and learning opportunities. Each record needs source, status, freshness, confidence, and verification history.
 
-### 5.7 AQENLY Assistant
-A contextual assistant aware of the active Workspace, objectives, learning history, materials, plan, assessments, revisions, and schedule. It can explain, recommend, and execute permitted actions. Require confirmation for consequential actions and maintain an audit trail.
+### 5.7 AQENLY Professor — specialized pedagogical agent
+The AQENLY Professor is the primary teaching capability across all five Workspaces. It is not a generic chat persona or a single prompt. It is a bounded pedagogical system that combines domain knowledge, the learner model, assessment evidence, instructional strategies, and validated content to conduct a continuous teaching cycle: identify the learning objective; estimate prior understanding; select an instructional intervention; explain or demonstrate; elicit learner reasoning; assess comprehension; diagnose errors cautiously; reinforce or advance; and verify retention or transfer later.
 
-### 5.8 Intelligence orchestration
+The Professor must:
+- teach proactively when evidence indicates a gap, not wait exclusively for a learner question;
+- adapt explanation depth, examples, analogy, language, pacing, and modality to the learner and task;
+- use guided questions and productive struggle where appropriate, but become more explicit when repeated attempts or learner context show that scaffolding is insufficient;
+- distinguish a knowledge gap, misconception, interpretation failure, procedural error, recall failure, and insufficient evidence without overdiagnosing from one response;
+- ground teaching in the active Workspace requirements, validated materials, source versions, rubrics, and item provenance;
+- generate practice only with declared provenance and quality checks;
+- test understanding through novel items, application, delayed retrieval, and transfer rather than relying only on chat satisfaction or assisted correctness;
+- record validated learning evidence, confidence, intervention history, and outcomes in the learner model;
+- explain why it selected an intervention and what evidence would justify advancing, repeating, or changing strategy.
+
+The Professor is a shared orchestration capability with Workspace-specific pedagogical profiles and domain knowledge. It may use several models or deterministic tools behind the AQENLY-owned gateway; it must not be implemented as five unrelated chatbots or as an unconstrained autonomous agent. The dedicated [Pedagogical Agent Operating Model](docs/foundation/PEDAGOGICAL-AGENT-OPERATING-MODEL.md) defines its lifecycle, quality gates, safety boundaries, and acceptance criteria.
+
+### 5.8 AQENLY Assistant — platform and action interface
+A contextual platform assistant aware of the active Workspace, objectives, learning history, materials, plan, assessments, revisions, opportunities, and schedule. It helps users navigate AQENLY, understand decisions, compare goals, manage workflows, and request actions. Teaching interactions should be routed to the AQENLY Professor rather than handled as an unstructured generic chat. The Assistant can recommend and execute permitted platform actions; consequential actions require confirmation and an audit trail.
+
+### 5.9 Intelligence orchestration
 Use a provider-independent, AQENLY-owned AI Gateway with task routing, model fallbacks, caching, structured outputs, evaluations, cost accounting, safety controls, and quotas. OpenRouter is the preferred aggregator and first adapter, not the owner of policy, canonical learner state, or authorization. Every model/provider endpoint must be explicitly allowlisted by task, data class, age cohort, geography, contractual eligibility, retention policy, and benchmark evidence. Unknown routes fail closed. See [OpenRouter AI Gateway](docs/foundation/OPENROUTER-AI-GATEWAY.md), [AI Orchestration](docs/foundation/AI-ORCHESTRATION-OPERATING-MODEL.md), and [AI Evaluation and Unit Economics](docs/foundation/AI-EVALUATION-AND-UNIT-ECONOMICS.md).
 
-### 5.9 Domain and evidence boundaries
+### 5.10 Domain and evidence boundaries
 
 The engines above are logical capabilities, not permission to mix canonical state. Identity/access, Workspace/goals, knowledge catalog, source/content, assessment, learning evidence, planning, opportunity, AI orchestration, commercial entitlements, communications, and audit/analytics have distinct ownership. See [Domain Model](docs/foundation/DOMAIN-MODEL.md).
 
@@ -126,8 +142,8 @@ Keep observations, deterministic scores, inferred estimates, recommendations, an
 3. **Material ingestion:** upload, extract, OCR, classify, segment, and validate.
 4. **Diagnosis:** establish a baseline and uncertainty.
 5. **Planning:** prioritize topics and allocate realistic study capacity.
-6. **Guided learning:** explanations, examples, practice, and active recall.
-7. **Assessment:** evaluate knowledge and application.
+6. **Guided learning:** the AQENLY Professor selects and delivers a pedagogical intervention using explanations, examples, Socratic prompts, worked examples, practice, and active recall as appropriate.
+7. **Assessment:** evaluate knowledge and application, including independent performance without answer assistance.
 8. **Error intelligence:** classify causes and prescribe corrective interventions.
 9. **Revision:** schedule reinforcement based on forgetting risk and evidence.
 10. **Measurement:** evaluate mastery, retention, progress, and readiness.
@@ -179,6 +195,7 @@ SEO landing pages and free tools may support acquisition, but must display fresh
 
 ## 10. Differentiating capabilities
 
+- **AQENLY Professor:** a proactive, domain-specialized teaching system that diagnoses understanding, adapts instruction, prescribes interventions, and verifies independent learning and retention. Its quality is measured by learner improvement, not conversation volume.
 - **Readiness Score:** evidence-backed readiness estimate with confidence, factors, and limitations.
 - **Opportunity Match:** compare learner competencies with new opportunities and identify gaps.
 - **Multi-Goal Intelligence:** manage multiple goals, overlap, scheduling, and trade-offs.
@@ -207,6 +224,8 @@ Design requirements:
 The approved visual direction is Midnight Navy, Graphite, Electric Blue, Tech Cyan, Ice White, and Silver, with Violet as a controlled accent. Inter is the primary interface typeface; Montserrat may be used for institutional display elements.
 
 ## 12. Business model
+
+AQENLY must not charge primarily for generic answers, summaries, or one-off study plans that general-purpose AI can produce. Subscription value must come from the persistent learning system: specialized teaching, validated domain context, cumulative learner intelligence, adaptive execution, reliable monitoring, assessments, progress evidence, and outcomes over time. The free tier must demonstrate genuine learning value; paid tiers may expand capacity, depth, automation, feedback, and continuity, not artificially hide entire Workspaces.
 
 All five Workspaces should be available across individual tiers. Differentiate plans by capacity, quotas, advanced analysis, and service levels — not by hiding entire Workspaces.
 

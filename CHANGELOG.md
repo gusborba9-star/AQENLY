@@ -2,6 +2,14 @@
 
 All notable repository and product-definition changes are recorded here.
 
+## 2026-12-20 — Pedagogical agent and competitor strategy
+
+- Defined the AQENLY Professor as a proactive, domain-specialized pedagogical system, distinct from the platform Assistant.
+- Added the teaching loop, intervention evidence, independent-learning checks, and pedagogical quality requirements.
+- Expanded competitor research across Qconcursos, Gran, Estratégia, TEC, Estuda.com, Khan Academy/Khanmigo, and Duolingo, including public user-feedback signals and evidence limitations.
+- Updated roadmap and acceptance expectations to measure learning transfer, not only assisted correctness or chat activity.
+- No application code, schema, migration, external AI integration, paid infrastructure, or deployment was created or authorized.
+
 ## 2026-12-20 — Repository foundation
 
 - Initialized the AQENLY repository and strategic README.

@@ -10,6 +10,7 @@ These cross-cutting specifications govern all Workspaces and implementation doma
 - [Identity, Learner and Guardian Model](IDENTITY-GUARDIAN-OPERATING-MODEL.md) — account/person/learner separation, scoped guardian and educator grants, age/autonomy boundaries, and institutional separation.
 - [Domain Contracts and Events](DOMAIN-CONTRACTS-AND-EVENTS.md) — command/query ownership, event envelopes, idempotency, concurrency, retries, and cross-domain workflows.
 - [Learning Intelligence](INTELLIGENCE-SPECIFICATION.md) — diagnostics, mastery, planning, revision, readiness, and empirical evaluation.
+- [Pedagogical Agent Operating Model](PEDAGOGICAL-AGENT-OPERATING-MODEL.md) — AQENLY Professor teaching loop, instructional strategies, learner interaction, evaluation, safety, and measurable transfer.
 - [Assessment Validation](ASSESSMENT-VALIDATION.md) — item quality, assessment validity, uncertainty, mastery evidence, and readiness policy.
 - [Document Intelligence](DOCUMENT-INTELLIGENCE.md) — secure ingestion, traceable extraction, version reconciliation, and quality evaluation.
 - [Document Pipeline Operating Model](DOCUMENT-PIPELINE-OPERATING-MODEL.md) — document/run/asset lifecycles, isolated processing, validation gates, retries, deletion propagation, and operational evaluation.

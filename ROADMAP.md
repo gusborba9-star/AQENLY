@@ -23,7 +23,7 @@ The roadmap sequences outcomes, not isolated screens. Work may proceed in parall
 
 The strategic/product baseline, five Workspace specifications, logical data/authorization contracts, document and retrieval operating models, AI governance, provider/minor screening, Brazil Digital Child Protection mapping, OpenRouter Gateway contract, identity/guardian model, AI evaluation framework, and first-increment execution contract are documented.
 
-The technology baseline is proposed for a local validation spike. No app code, physical schema, migrations, external AI integration, hosted project or production infrastructure exists. GitHub branch protection is not active yet.
+The technology baseline is proposed for a local validation spike. No app code, physical schema, migrations, external AI integration, hosted project or production infrastructure exists. A main-branch ruleset has been created by the repository owner; enforcement and required-check matching must still be verified through a real pull-request cycle.
 
 ### Remaining work
 
@@ -35,7 +35,7 @@ The technology baseline is proposed for a local validation spike. No app code, p
 - benchmark task-specific AI and retrieval candidates using rights-cleared datasets;
 - complete source-by-source rights and commercial-use decisions for initial content;
 - set measurable first-slice acceptance thresholds from baseline tests;
-- complete competitor workflow research with current plan/feature and user-review evidence;
+- complete hands-on competitor workflow tests across representative plans, mobile/web journeys, and current feature limits; public-source research is documented, but not a substitute for direct product testing;
 - confirm repository visibility and IP policy.
 
 ### Phase 0 exit criteria
@@ -65,7 +65,7 @@ Capabilities:
 - practice sessions and answer feedback;
 - error classification and revision scheduling;
 - mastery/performance evidence;
-- initial contextual Assistant with explicit action permissions;
+- initial AQENLY Professor with a bounded teaching loop (diagnose → teach → elicit reasoning → assess → intervene → verify), plus a contextual platform Assistant with explicit action permissions;
 - initial Learning Passport.
 
 Exit criteria:
@@ -161,10 +161,10 @@ Capabilities:
 - Explain My Progress;
 - advanced retention and transfer checks;
 - richer Learning Passport and longitudinal competency graph;
-- improved Assistant orchestration and controlled actions.
+- advanced AQENLY Professor orchestration, proactive intervention policies, cross-goal transfer checks, and controlled Assistant actions.
 
 Exit criteria:
-- recommendations demonstrate measurable usefulness in evaluation;
+- Professor interventions demonstrate measurable improvement over answer-only/chat-only baselines; recommendations demonstrate measurable usefulness in evaluation;
 - scores are calibrated and limitations disclosed;
 - model changes are evaluated against regression datasets;
 - incremental value is demonstrated against simpler baselines.

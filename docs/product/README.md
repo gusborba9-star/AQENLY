@@ -31,6 +31,15 @@ These are conceptual boundaries, not a finalized relational schema. Normalize an
 - Assistant actions require scoped authorization; consequential actions require confirmation.
 - Learner-specific records are private by default.
 
+## Pedagogical-agent invariants
+
+- Teaching is a structured workflow, not an unbounded chat completion.
+- The Professor uses the active goal, requirement version, learner evidence, and authorized materials as context.
+- A teaching intervention records its objective, strategy, evidence basis, learner response, outcome, and follow-up check.
+- The system distinguishes assisted correctness from independent understanding.
+- Proactive interventions must be relevant, explainable, rate-limited, and dismissible; they must not create compulsive engagement loops.
+- A model-generated explanation or question is not treated as verified knowledge until it passes task-appropriate validation.
+
 ## Product quality
 
 For each feature, specify normal path, empty state, invalid input, failure/retry, permissions, auditability, mobile behavior, accessibility, analytics, and acceptance evidence.
