@@ -225,3 +225,10 @@ A release candidate must pass:
 ## Status tracking
 
 Each roadmap item should be tracked as **Proposed**, **Ready**, **In progress**, **Blocked**, **Validated**, or **Deferred**. Include owner, dependencies, acceptance evidence, risk, and decision links. Do not use percentage complete without a defined denominator and evidence.
+
+
+## AQENLY Library — cross-phase delivery
+
+The Library is a cross-cutting capability, not a standalone file-viewer project. Its foundation (rights metadata, private asset lifecycle, authorization, threat controls, revocation, audit, and accessibility) belongs in Phase 0 design and Phase 1 implementation readiness. The initial Protected Reader should be released only for AQENLY-owned/commissioned or otherwise rights-cleared content and private learner uploads. Material Intelligence and Professor integration should follow with source/version traceability and per-operation rights checks. Third-party catalog expansion depends on written licenses. A creator/publisher marketplace remains a later Phase 6 ecosystem capability.
+
+Do not treat a paid subscription as copyright permission. Do not expose protected originals or durable public URLs. Personal photography/screenshots are acknowledged residual risks; prioritize controls against direct-file sharing, shared credentials, bulk extraction, and unauthorized distribution at scale. See [AQENLY Library & Content Intelligence](docs/foundation/CONTENT-LIBRARY-AND-PROTECTED-DELIVERY.md).
