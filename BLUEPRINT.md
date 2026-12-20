@@ -46,7 +46,7 @@ Primary jobs:
 
 ## 4. Product structure: five Workspaces
 
-All five Workspaces are part of the launch product. Launch depth may be staged by validated use case, but no Workspace should be represented as complete if it is only a decorative landing page.
+All five Workspaces must be available in the initial public product launch. Depth and coverage may be staged transparently, but each Workspace must support a real, validated end-to-end learner journey at launch. A navigation item, landing page, mock dashboard, or disconnected demo does not count as availability. See [the Workspace Launch Acceptance Matrix](docs/workspaces/ACCEPTANCE-MATRIX.md).
 
 ### 4.1 AQENLY Exams
 Public examinations and competitive selection processes:
@@ -112,6 +112,12 @@ A contextual assistant aware of the active Workspace, objectives, learning histo
 
 ### 5.8 Intelligence orchestration
 Use a provider-independent AI layer with task routing, model fallbacks, caching, structured outputs, evaluations, cost accounting, safety controls, and quotas. Do not bind core business logic to a single model vendor.
+
+### 5.9 Domain and evidence boundaries
+
+The engines above are logical capabilities, not permission to mix canonical state. Identity/access, Workspace/goals, knowledge catalog, source/content, assessment, learning evidence, planning, opportunity, AI orchestration, commercial entitlements, communications, and audit/analytics have distinct ownership. See [Domain Model](docs/foundation/DOMAIN-MODEL.md).
+
+Keep observations, deterministic scores, inferred estimates, recommendations, and outcomes separate. Mastery and readiness are versioned estimates with evidence and uncertainty, never unqualified facts. See [Learning Intelligence Specification](docs/foundation/INTELLIGENCE-SPECIFICATION.md).
 
 ## 6. Learning lifecycle
 
@@ -249,7 +255,11 @@ Before public launch, validate:
 - support and incident procedures;
 - sustainable unit economics.
 
-## 16. Open decisions
+## 16. Delivery governance
+
+Requirements must be traceable from strategic intent through product requirements, implementation, acceptance criteria, and test evidence. See [Requirements Traceability](docs/foundation/REQUIREMENTS-TRACEABILITY.md) and [Delivery Governance](docs/foundation/DELIVERY-GOVERNANCE.md). Content, question, and source quality must follow [Content Quality Standard](docs/foundation/CONTENT-QUALITY.md). AI tasks must follow [AI Governance](docs/foundation/AI-GOVERNANCE.md). Initial risks are tracked in [Risk Register](docs/foundation/RISK-REGISTER.md).
+
+## 17. Open decisions
 
 The following remain explicit validation items, not settled facts:
 - initial launch cohort and depth per Workspace;
