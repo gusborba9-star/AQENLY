@@ -61,6 +61,10 @@ No production deployment, paid infrastructure provisioning, destructive migratio
 - [Design system](docs/design-system/README.md)
 - [Security and privacy](docs/security/README.md)
 - [Decision records](docs/decisions/README.md)
+- [Foundation specifications](docs/foundation/)
+- [Workspace launch acceptance matrix](docs/workspaces/ACCEPTANCE-MATRIX.md)
+- [Contributing](CONTRIBUTING.md)
+- [Public repository policy](docs/foundation/REPOSITORY-POLICY.md)
 
 ## Current status
 
