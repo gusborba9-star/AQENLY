@@ -45,6 +45,7 @@ const requiredFiles = [
   "docs/foundation/DOCUMENT-INTELLIGENCE.md",
   "docs/foundation/DOCUMENT-PIPELINE-OPERATING-MODEL.md",
   "docs/foundation/SEARCH-AND-RETRIEVAL-OPERATING-MODEL.md",
+  "docs/foundation/SEARCH-AND-RETRIEVAL-OPERATING-MODEL.md",
   "docs/foundation/AI-GOVERNANCE.md",
   "docs/foundation/DATA-GOVERNANCE.md",
   "docs/foundation/TENANCY-AUTHORIZATION.md",
