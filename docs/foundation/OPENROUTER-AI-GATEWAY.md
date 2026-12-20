@@ -145,3 +145,14 @@ Required tests:
 6. Add minor-facing traffic only after all legal, provider and safety gates are signed off.
 
 No provider key, account, paid credit purchase, live learner-data processing or deployment is authorized by this document.
+
+
+## 12. Primary documentation and terms
+
+- [OpenRouter Terms of Service](https://openrouter.ai/terms/)
+- [OpenRouter Privacy Policy](https://openrouter.ai/privacy/)
+- [OpenRouter FAQ](https://openrouter.ai/docs/faq)
+- [OpenRouter Zero Data Retention](https://openrouter.ai/docs/guides/features/zdr)
+- [OpenRouter provider selection and routing](https://learn.openrouter.ai/courses/control-routing/provider-selection)
+
+These sources are dynamic. Re-check the exact published terms, API features, provider endpoint policies and account-level guardrails before procurement, implementation of live routing, or any change in data classification/age cohort.
