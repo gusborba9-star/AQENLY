@@ -1,10 +1,10 @@
-# Architecture — initial baseline
+# Architecture — baseline and decision status
 
-**Status:** conceptual baseline; no production stack has been selected.
+**Status:** modular-monolith direction adopted for the first implementation increments; managed vendors and production topology remain conditional until local validation and procurement review.
 
 ## Architectural direction
 
-Start with a modular application and explicit domain boundaries. Extract independently deployed services only when workload, reliability, team ownership, or scaling evidence justifies the operational cost.
+Start with a TypeScript modular monolith and explicit domain boundaries. Keep web request handling separate from durable background processing. Extract independently deployed services only when workload, reliability, team ownership, or scaling evidence justifies the operational cost.
 
 ## Logical domains
 
@@ -25,34 +25,30 @@ Workspace-specific behavior must be expressed through explicit configuration, do
 
 Separate source documents, extracted facts, normalized requirements, generated learning assets, and learner-specific records. Each needs provenance, versioning, and access policy.
 
-Tenancy and authorization must be designed across primary storage, object storage, background jobs, search, embeddings, caches, exports, analytics, and support tooling. See [Tenancy and Authorization](../foundation/TENANCY-AUTHORIZATION.md) and [Threat Model](../foundation/THREAT-MODEL.md).
+Tenancy and authorization must be designed across primary storage, object storage, background jobs, search, embeddings, caches, exports, analytics, and support tooling. See [Tenancy and Authorization](../foundation/TENANCY-AUTHORIZATION.md), [Resource Authorization Matrix](../foundation/AUTHORIZATION-MATRIX.md), and [Threat Model](../foundation/THREAT-MODEL.md).
 
 The canonical concepts and relationships are documented in the [Logical Data Dictionary](../foundation/LOGICAL-DATA-DICTIONARY.md). It is not a physical schema.
 
-## Candidate technology direction
+## Technology baseline
 
-Potential baseline: Next.js, React, TypeScript, PostgreSQL, object storage, and asynchronous workers. Supabase is a candidate backend platform, not an irrevocable decision. Evaluate portability, operational burden, security model, cost, data export, and local/CI testability before adoption.
+See [Technology Baseline ADR](TECHNOLOGY-BASELINE-ADR.md). The first-slice baseline is Next.js App Router, React, TypeScript, Tailwind, PostgreSQL, SQL migrations, RLS, a modular monolith, and a separate worker boundary. Supabase is the preferred managed backend candidate, Vercel the preferred hosting candidate, and pgvector is conditional on retrieval benchmarks. These are not production provisioning approvals.
 
-AI calls should pass through an application-owned orchestration boundary. Persist model/provider metadata, prompt/version identifiers where appropriate, latency, token/cost estimates, evaluation outcome, and safety events without logging sensitive content unnecessarily.
+## AI architecture
 
-## Architecture validation required
+All model calls pass through the AQENLY-owned AI Gateway. OpenRouter is the preferred aggregator/first adapter, not the system of record or policy authority. See [OpenRouter AI Gateway](../foundation/OPENROUTER-AI-GATEWAY.md), [AI Orchestration](../foundation/AI-ORCHESTRATION-OPERATING-MODEL.md), and [AI Evaluation and Unit Economics](../foundation/AI-EVALUATION-AND-UNIT-ECONOMICS.md).
 
-- expected learner and institutional scale;
-- data model and tenant boundary;
-- RLS/authorization strategy and test harness;
-- document size, OCR, queue, retry, and idempotency requirements;
-- search and vector retrieval evaluation;
-- AI model routing and provider fallback;
-- backup, restore, RPO/RTO, and incident response;
-- cost and portability analysis;
-- source rights, connector failure, and takedown behavior.
+## Environment and delivery
 
-Use [Architecture Decision Framework](DECISION-FRAMEWORK.md) for evidence, options, ADRs, workload assumptions, and cost comparisons.
+See [Environment and Delivery Topology](ENVIRONMENT-AND-DELIVERY-TOPOLOGY.md). Local, CI and Preview use synthetic data and isolated credentials. Hosted production remains disabled until a separate release authorization.
 
-## Non-goals for the initial foundation
+## Architecture validation and non-decisions
 
-- premature microservices;
-- provider-specific business logic;
-- unbounded AI usage;
-- scraping sources without terms/licensing review;
-- production deployment or paid infrastructure provisioning without explicit approval.
+- validate expected learner and institutional scale with explicit workload assumptions;
+- complete local stack, migration, RLS, storage, worker, export and restore spike;
+- validate document size, OCR, queue, retry, idempotency and cancellation requirements;
+- benchmark PostgreSQL full-text and pgvector before adopting an external search service;
+- obtain OpenRouter contractual clarification and DPA review before confidential/minor data;
+- close source rights, data transfer, backup, RPO/RTO and incident response requirements;
+- select observability, email, payment and queue providers only after cost/privacy comparisons.
+
+No paid plan, hosted project, production region, third-party key, production deployment or hosted migration is authorized by this baseline.
