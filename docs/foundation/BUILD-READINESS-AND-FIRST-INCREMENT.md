@@ -121,17 +121,49 @@ The Academic vertical slice is accepted only when:
 - export/delete flows are exercised;
 - no production deployment or paid infrastructure was required.
 
-## 7. Current blockers before the first implementation PR
+## 7. Readiness gates — separate start of construction from live launch
 
-- Configure GitHub branch protection/ruleset for main and require Validate documentation.
-- Confirm the preferred stack through the disposable local spike in the Technology Baseline ADR.
-- Define the final age/guardian legal policy with Brazilian counsel before enabling minors.
-- Obtain written OpenRouter clarification and DPA review before any minor/confidential learner traffic.
-- Build the AI route eligibility registry and benchmark corpus before model selection.
-- Finish the design-system token/component specification and first real responsive prototype.
-- Close source rights for any content to be collected, transformed, displayed or redistributed.
-- Define measurable first-slice acceptance thresholds from baseline testing.
-- Confirm repository visibility policy; current repository is public and must contain no secrets, private learner data or unlicensed material.
+Do not treat every production/legal dependency as a blocker to local, synthetic-data engineering. Apply the following gates at the correct boundary.
+
+### Gate A — before the first substantive implementation PR
+
+- Configure a GitHub ruleset for main: require pull requests, require the Validate documentation check, block force-push and branch deletion. Add code-quality checks as they are introduced.
+- Confirm the first slice scope and adult-only test cohort (18+) in this document.
+- Pin Node.js, package manager, Next.js and Supabase CLI versions in the first scaffold.
+- Ensure the implementation environment uses synthetic fixtures and has no production credentials.
+- Confirm an owner and acceptance contract for the local architecture spike.
+
+### Gate B — work that can proceed during the local spike
+
+- Validate the proposed Next.js/TypeScript and local Supabase stack; do not provision hosted infrastructure.
+- Implement only disposable/local proof code for migrations, RLS, private storage, worker idempotency/retry, export and restore.
+- Build the AI Gateway contract with a deterministic fake adapter. OpenRouter may be exercised only with synthetic/public test data after account/terms review.
+- Create synthetic, rights-cleared benchmark fixtures and derive measurable thresholds from baseline results.
+- Complete the minimum design tokens and critical component states needed for the first responsive slice; expand the design system iteratively before broad UI rollout.
+
+### Gate C — before external services process adult/confidential learner data
+
+- Obtain written OpenRouter clarification and DPA/privacy review for AQENLY's downstream product and exact data flows.
+- Approve each provider/model/endpoint, feature, retention policy, geography and task; unknown routes remain denied.
+- Complete the AI route eligibility registry, benchmark report, fallback tests and cost controls.
+- Approve storage, OCR, search and observability processors and their data-transfer/retention terms.
+
+### Gate D — before any child/adolescent data or minor-facing onboarding
+
+- Obtain qualified Brazilian legal review of ECA Digital/LGPD applicability, legal bases, best-interest assessments, age assurance, guardian/educator roles and notices.
+- Obtain written OpenRouter and downstream provider confirmation that the exact product, user cohort and use case are permitted.
+- Implement and test age-appropriate experience, scoped guardian relationships, child-safety moderation, reporting/escalation, retention and rights workflows.
+- Keep all minor-related data paths disabled until every applicable gate is signed off.
+
+### Gate E — before public launch or third-party content ingestion
+
+- Complete source-by-source rights review before collecting, transforming, displaying or redistributing third-party material. User-owned uploads may be used only under the uploader's rights/authority and the platform's documented terms.
+- Validate all five Workspace end-to-end journeys; no Workspace may launch as a decorative route.
+- Complete responsive/accessibility tests, operational monitoring, incident response, backup/restore drills, deletion propagation and recovery.
+- Validate plan pricing, quotas and contribution margin before offering paid plans or unlimited-looking AI allowances.
+- Confirm repository visibility/IP policy. The repository is public; never commit secrets, private learner data or unlicensed material.
+
+This gate model deliberately permits local, synthetic-data construction while blocking unapproved processing, paid infrastructure and production release.
 
 ## 8. Authorization boundary
 
