@@ -31,3 +31,16 @@ Before production:
 - identify early-warning indicators;
 - link mitigations to roadmap items and acceptance evidence;
 - review after architecture, legal, and threat-model assessments.
+
+
+## AQENLY Library risks to track
+
+| Risk | Impact | Required mitigation / evidence |
+|---|---|---|
+| Unclear or insufficient content rights | Copyright claims, takedowns, forced disablement, commercial exposure | Operation-specific rights register; written license evidence; legal review; fail-closed permissions |
+| Bulk redistribution or shared accounts | Loss of content value, license breach, publisher distrust | Protected delivery, short-lived scoped tokens, individualized watermarking, server-side entitlement, abuse monitoring and incident workflow |
+| Overly restrictive reader controls | Reading friction, accessibility failures, churn | User testing, accessible reader, proportional thresholds, avoid intrusive device fingerprinting |
+| False confidence in DRM | Residual copying and legal exposure | Explicitly document screenshot/photography limits; do not promise absolute prevention; test scalable extraction controls |
+| Derivatives outlive source rights | Unauthorized continued use in AI/search/materials | Asset-to-derivative lineage, expiry/revocation propagation, cache/index invalidation, audit |
+| Private uploads leak into shared contexts | Privacy and copyright violations | Private-by-default isolation; cross-user/tenant negative tests; no shared reuse without separate authorization |
+| AI processing exceeds license scope | Provider/legal exposure | Per-operation permission checks and provider/cohort eligibility gate; disable unauthorized AI features |

@@ -43,3 +43,17 @@ These are conceptual boundaries, not a finalized relational schema. Normalize an
 ## Product quality
 
 For each feature, specify normal path, empty state, invalid input, failure/retry, permissions, auditability, mobile behavior, accessibility, analytics, and acceptance evidence.
+
+
+## AQENLY Library invariants
+
+- The Library is an in-platform learning environment connected to Material Intelligence and AQENLY Professor, not merely a file list or generic PDF viewer.
+- Content origin and rights class are explicit: AQENLY-owned/commissioned, third-party licensed, official/public-source, user-uploaded personal, or AQENLY-generated derivative.
+- User uploads are private by default and never become shared catalog content by default.
+- Reading, personal annotation, and redistribution are distinct permissions.
+- Protected delivery is authorized server-side and does not expose original files or durable public links.
+- Individualized watermarks and abuse controls deter and investigate redistribution at scale; they do not promise to prevent all photography or screenshots.
+- AI processing, OCR, indexing, summaries, translations, and generated exercises require the relevant rights and provider/cohort approval.
+- Reading activity alone is not mastery evidence; learning evidence comes from validated assessment and retrieval.
+
+See [AQENLY Library & Content Intelligence](../foundation/CONTENT-LIBRARY-AND-PROTECTED-DELIVERY.md).

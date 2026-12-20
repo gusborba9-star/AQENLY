@@ -245,3 +245,16 @@ The strategic opportunity is a stronger end-to-end operating model that connects
 7. continuity across goals and Workspaces through the Learning Passport.
 
 No public-source review proves that competitors lack this complete combination. The claim remains a differentiation hypothesis until hands-on tests and learner research verify actual workflow gaps and willingness to pay. AQENLY should support users' existing course providers and materials rather than requiring immediate replacement.
+
+
+## 12. AQENLY Library & Content Intelligence — differentiation hypothesis
+
+**Observed market context:** the reviewed providers already offer combinations of PDFs, video lessons, teacher-authored materials, question banks, study plans, and AI-assisted explanations. Therefore, a digital library or in-app PDF reader alone is not a defensible differentiator.
+
+**AQENLY opportunity:** provide a controlled, rights-aware learning environment in which authorized materials are connected to a longitudinal learner model and the AQENLY Professor. A page or concept can lead to source-grounded explanation, diagnosis, practice, a validated learning-evidence event, and later revision. The Library also supports a coherent content-access model without requiring the learner to move between unrelated tools.
+
+**Value dimensions:** (1) licensed/owned materials available in the learner's workflow; (2) source/version traceability; (3) rights-aware OCR, indexing, and AI processing; (4) private annotations; (5) Protected Reader with individualized watermark and anti-bulk-redistribution controls; (6) Professor integration and learning evidence. The anti-redistribution model is a trust and rights-enablement capability, not by itself a unique pedagogical moat.
+
+**Competitive claim boundary:** do not claim competitors lack in-app materials, protected readers, watermarking, or DRM without hands-on product evidence. The differentiation hypothesis is the integrated combination of rights-aware content delivery, source-grounded teaching, and longitudinal learning evidence. Validate with product teardown, rights-holder interviews, learner research, and willingness-to-pay tests.
+
+**Risks and dependencies:** content acquisition cost, publisher licensing, scope of AI derivative rights, accessibility, storage/egress, watermark friction, and residual photography/screenshot risk. No commercial content collection should launch without documented rights clearance.

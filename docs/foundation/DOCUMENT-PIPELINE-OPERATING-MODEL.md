@@ -180,3 +180,10 @@ Resolve through evidence-backed ADRs and workload tests:
 - deletion SLAs and third-party processor deletion guarantees.
 
 This operating model is not proof of secure implementation, extraction accuracy, legal compliance, or production readiness.
+
+
+## Library asset path and rights-aware derivatives
+
+The pipeline must distinguish private learner uploads from AQENLY Library/catalog assets. A catalog asset cannot enter publication or processing until its rights metadata is complete and the relevant operation is authorized. Model permissions as a set of allowed operations, not a single Boolean. At minimum, gate storage, display, OCR/extraction, indexing/embedding, external AI processing, summary/translation/adaptation, exercise generation, accessibility transformations, caching, and institutional delivery independently.
+
+Every extracted page, segment, OCR result, embedding, retrieval chunk, summary, exercise, and other derivative must preserve lineage to the original asset and version. Revocation/expiry/takedown must trigger the defined downstream invalidation or deletion workflow across storage, caches, indexes, queues, and model retrieval. Do not delete learner-authored annotations automatically if they can lawfully remain; detach/redact protected excerpts as necessary. See [AQENLY Library & Content Intelligence](CONTENT-LIBRARY-AND-PROTECTED-DELIVERY.md).

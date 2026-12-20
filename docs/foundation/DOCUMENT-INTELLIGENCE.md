@@ -77,3 +77,11 @@ Define idempotency keys, retry policy, timeouts, queue limits, cancellation, par
 ## 9. Evaluation set
 
 Build a legally usable, representative test corpus including native PDFs, scanned PDFs, low-quality images, tables, multi-column layouts, amendments, duplicate versions, malformed files, and multilingual content. Annotate ground truth and evaluate field-level precision/recall, page localization, table accuracy, contradiction detection, processing latency, and cost.
+
+## Protected Library and rights-aware processing
+
+Document Intelligence supports two distinct paths: private learner documents and catalog/library assets. Private uploads remain scoped to the uploader and authorized context; catalog assets require an explicit rights record before display or processing. Do not infer that upload permission includes redistribution, OCR, indexing, external AI processing, summarization, translation, or exercise generation.
+
+Every extraction and derivative must retain source asset/version and page/segment provenance. Before OCR, indexing, embedding, retrieval, AI processing, or derivative creation, check the permission for that specific operation, the learner's entitlement/cohort, and provider eligibility. When a right is missing or revoked, disable the affected operation and propagate invalidation to downstream caches/indexes/derivatives. Reading may continue only if display rights remain valid.
+
+The Library's Protected Reader must not expose the original protected file or durable public URL. Page/segment delivery, watermarking, entitlement checks, revocation, and anti-extraction controls are specified in [AQENLY Library & Content Intelligence](CONTENT-LIBRARY-AND-PROTECTED-DELIVERY.md).

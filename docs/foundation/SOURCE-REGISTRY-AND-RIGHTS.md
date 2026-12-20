@@ -205,3 +205,14 @@ These portals are high-value sources for discovering the board's own notices, sc
 | Board portals | High for board-managed events | Strong for board's own publication | Manual rights review before reproduction | Board-specific, not national opportunity coverage |
 
 No connector above should be marked fully **Approved** for unrestricted commercial ingestion on the basis of this review alone. The source registry must capture the exact permitted operations and evidence before activation.
+
+
+## Library-specific rights and permitted operations
+
+A source or asset used by AQENLY Library must not be approved through a single generic “commercial use” flag. Record operation-specific permissions for storage, in-platform display/streaming, page/segment rendering, OCR, extraction, indexing, search/embeddings, external AI processing, summaries/translations/adaptations, exercise generation, excerpts/thumbnails, accessibility transformations, caching/backups, and institutional sublicensing where relevant.
+
+Each permission must have an evidence reference, rights holder/provider, audience, territory, effective period, attribution requirement, revocation/takedown path, and review owner. If a required permission is absent, expired, ambiguous, or revoked, fail closed for that operation. Reading may remain available when AI processing is not authorized, if the display license remains valid.
+
+Separate AQENLY-owned/commissioned content, third-party licensed content, official/public-source content, private user uploads, and AQENLY-generated derivatives. A user upload is not evidence of redistribution rights and must remain private by default. Public availability does not automatically grant commercial reuse. A paid subscription grants access only within the rights and entitlement scope; it does not grant copyright ownership or onward distribution rights.
+
+On expiry, revocation, or takedown, propagate the decision to reader delivery, cached assets, OCR, search indexes, embeddings, AI retrieval, and derivatives as required by the applicable rights. Preserve only records that may lawfully remain, such as learner-authored notes or audit evidence, and remove or redact protected excerpts when required. See [AQENLY Library & Content Intelligence](CONTENT-LIBRARY-AND-PROTECTED-DELIVERY.md).
