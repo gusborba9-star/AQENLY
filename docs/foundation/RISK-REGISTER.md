@@ -19,7 +19,7 @@
 | R-13 | Weak item quality undermines diagnostics and mastery | High | Question lifecycle, provenance, calibration, reporting and correction |
 | R-14 | Plans overfit to estimated study time or unrealistic schedules | Medium/High | Feasibility checks, learner feedback, scenario disclosure |
 | R-15 | Public launch lacks recovery, monitoring, or incident readiness | Critical | Release gate for backups, restore drills, observability, incident runbooks |
-| R-16 | Selected AI provider terms prohibit or constrain use in a platform likely to be accessed by minors | Critical | Provider-by-provider age/use eligibility review; written approval for ambiguous terms; enforce route deny rules; complete minor-safety and Brazilian legal review before processing learner data |
+| R-16 | Selected AI provider terms prohibit or constrain use in a platform likely to be accessed by minors | Critical | Provider-by-provider age/use eligibility review; written approval for ambiguous terms; enforce route deny rules; complete minor-safety and Brazilian legal review before processing learner data |\n| R-17 | AQENLY's likely access by children/adolescents triggers ECA Digital and LGPD obligations not reflected in product design | Critical | Feature-by-feature legal applicability matrix; privacy-by-default; age assurance minimization; guardian controls; AI safety review/disable controls; reporting/escalation; qualified Brazilian counsel sign-off before minor onboarding |
 
 ## Required follow-up
 
