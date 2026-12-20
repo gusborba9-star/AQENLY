@@ -1,6 +1,6 @@
 # AI Orchestration and Model Operations
 
-**Status:** provider-neutral architecture and operating contract. No model, vendor, hosting topology, external data-processing agreement, or numeric production threshold is selected.
+**Status:** provider-neutral architecture and operating contract. OpenRouter is the preferred aggregator/first adapter per the [OpenRouter AI Gateway contract](OPENROUTER-AI-GATEWAY.md); no model endpoint, provider route, hosting topology, external data-processing agreement, or numeric production threshold is approved.
 
 ## 1. Responsibility boundary
 
