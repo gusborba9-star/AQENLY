@@ -12,7 +12,7 @@ These cross-cutting specifications govern all Workspaces and implementation doma
 - [Learning Intelligence](INTELLIGENCE-SPECIFICATION.md) — diagnostics, mastery, planning, revision, readiness, and empirical evaluation.
 - [Pedagogical Agent Operating Model](PEDAGOGICAL-AGENT-OPERATING-MODEL.md) — AQENLY Professor teaching loop, instructional strategies, learner interaction, evaluation, safety, and measurable transfer.
 - [Assessment Validation](ASSESSMENT-VALIDATION.md) — item quality, assessment validity, uncertainty, mastery evidence, and readiness policy.
-- [Document Intelligence](DOCUMENT-INTELLIGENCE.md) — secure ingestion, traceable extraction, version reconciliation, and quality evaluation.
+- [AQENLY Library & Content Intelligence](CONTENT-LIBRARY-AND-PROTECTED-DELIVERY.md) — Protected Reader, rights classes, anti-redistribution controls, individualized watermarking, content/AI permissions, accessibility, revocation, and acceptance criteria.\n- [Document Intelligence](DOCUMENT-INTELLIGENCE.md) — secure ingestion, traceable extraction, version reconciliation, and quality evaluation.
 - [Document Pipeline Operating Model](DOCUMENT-PIPELINE-OPERATING-MODEL.md) — document/run/asset lifecycles, isolated processing, validation gates, retries, deletion propagation, and operational evaluation.
 - [Search and Retrieval Operating Model](SEARCH-AND-RETRIEVAL-OPERATING-MODEL.md) — corpus partitioning, authorization at retrieval, hybrid search, provenance, freshness, prompt-injection boundaries, and deletion propagation.
 - [Content Quality](CONTENT-QUALITY.md) — source rights, provenance, question lifecycle, corrections, and freshness.
