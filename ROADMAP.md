@@ -1,7 +1,7 @@
 # AQENLY — Product Roadmap
 
-**Version:** 1.0-draft  
-**Status:** Proposed sequence; gates and dependencies must be validated.
+**Version:** 1.1  
+**Status:** Phase 0 documentation baseline consolidated; architecture validation and governance gates remain open. No application implementation has started.
 
 The roadmap sequences outcomes, not isolated screens. Work may proceed in parallel only when dependencies, ownership, and acceptance evidence are clear. No phase is complete merely because its UI exists.
 
@@ -19,27 +19,36 @@ The roadmap sequences outcomes, not isolated screens. Work may proceed in parall
 
 **Outcome:** a coherent, testable product definition and validated architecture baseline.
 
-Work:
-- consolidate personas, jobs, user journeys, and five-Workspace scope;
-- define domain model, shared engines, permissions, and data classification;
-- evaluate stack, hosting, queues, storage, search, AI orchestration, and portability;
-- establish design tokens, components, accessibility rules, and interaction patterns;
-- define source registry, content provenance, licensing review, and document pipeline;
-- define privacy, security, threat model, backup, and recovery requirements;
-- establish quality strategy, test pyramid, observability, and cost model;
-- create requirements traceability and acceptance matrices for all five Workspaces;
-- define initial domain boundaries, evidence semantics, content-quality policy, AI governance, and public-repository policy;
-- establish a risk register with accountable owners and release-blocking mitigations.
+### Current status
 
-Exit criteria:
+The strategic/product baseline, five Workspace specifications, logical data/authorization contracts, document and retrieval operating models, AI governance, provider/minor screening, Brazil Digital Child Protection mapping, OpenRouter Gateway contract, identity/guardian model, AI evaluation framework, and first-increment execution contract are documented.
+
+The technology baseline is proposed for a local validation spike. No app code, physical schema, migrations, external AI integration, hosted project or production infrastructure exists. GitHub branch protection is not active yet.
+
+### Remaining work
+
+- configure branch protection and required CI checks;
+- complete local architecture spike for runtime, Supabase local stack, RLS, private storage, worker, migration and restore;
+- complete detailed design-system tokens, components and responsive prototype;
+- obtain written OpenRouter eligibility/DPA clarification before any confidential/minor traffic;
+- complete Brazilian legal review of minor/guardian flows and ECA Digital applicability;
+- benchmark task-specific AI and retrieval candidates using rights-cleared datasets;
+- complete source-by-source rights and commercial-use decisions for initial content;
+- set measurable first-slice acceptance thresholds from baseline tests;
+- complete competitor workflow research with current plan/feature and user-review evidence;
+- confirm repository visibility and IP policy.
+
+### Phase 0 exit criteria
+
 - material architecture choices have ADRs and evidence;
 - core domain and data boundaries are reviewed;
 - launch journeys and acceptance criteria exist for all five Workspaces;
-- critical legal, privacy, content-rights, and cost risks have owners and mitigations;
+- critical legal, privacy, content-rights, AI-quality and cost risks have owners and mitigations;
 - no unresolved blocker is hidden behind a UI prototype;
 - all five Workspaces have documented end-to-end acceptance journeys;
-- critical domain, privacy, content-rights, AI-quality, and repository risks have explicit owners and mitigations;
-- the team has approved the minimum viable scope for the first implementation increment.
+- critical domain, privacy, content-rights, AI-quality and repository risks have explicit owners and mitigations;
+- the team has approved the minimum viable scope for the first implementation increment;
+- local/CI spike passes and all mandatory repository checks are enforced.
 
 ## Phase 1 — Shared learning core
 
@@ -71,9 +80,9 @@ Exit criteria:
 
 **Outcome:** each Workspace has a real, coherent workflow on the shared core.
 
-For each Workspace, deliver:
-
 All five Workspaces must be included in the initial public launch. Their feature depth can expand incrementally, but each must pass the shared minimum workflow and its Workspace-specific acceptance criteria in [the Launch Acceptance Matrix](docs/workspaces/ACCEPTANCE-MATRIX.md).
+
+For each Workspace, deliver:
 - onboarding and objective configuration;
 - requirement/content model;
 - diagnostic or baseline assessment;
