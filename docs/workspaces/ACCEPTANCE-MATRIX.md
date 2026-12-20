@@ -2,6 +2,8 @@
 
 **Invariant:** all five Workspaces are available in the initial public product launch. Scope depth may differ, but each must support a genuine end-to-end learner outcome. A navigation item, empty dashboard, or disconnected mock is not availability.
 
+Detailed behavior and edge cases are defined in the five [Workspace specifications](README.md). This matrix is the cross-Workspace release gate, not a replacement for those specifications.
+
 ## Shared minimum workflow
 
 Every Workspace must support:
@@ -13,41 +15,44 @@ Every Workspace must support:
 6. complete learning/practice activities;
 7. receive feedback and record errors;
 8. perform a revision or reassessment;
-9. see progress, evidence, and next recommended action;
+9. see progress, evidence, uncertainty, and next recommended action;
 10. export or manage learner data and exercise privacy controls.
 
 ## Workspace-specific acceptance
 
 ### Exams
-- Select a real public examination/opportunity and role/position.
-- View current status, issuing authority, source link, verification timestamp, and notice version.
+- Select a real public examination/opportunity and exact role/edition.
+- View status, issuing authority, source link, verification timestamp, and notice version.
 - Distinguish official notice requirements from inferred/historical analysis.
 - Create a requirement map by subject/topic and preserve weights only when the source defines them.
 - Complete diagnosis, plan, practice, error correction, revision, and progress report.
 - Process an amendment as a new version and show affected requirements/plans.
-- Clearly identify official, licensed, adapted, and generated questions.
+- Clearly identify official, licensed, adapted, user-submitted, and generated questions.
+- Never present unverified aggregator data as an official fact.
 
 ### Admissions
-- Select an admissions target (ENEM or a supported vestibular) and target institution/course where applicable.
+- Select an admissions target (ENEM or supported vestibular) and institution/course where applicable.
 - Map competencies and subject areas to the applicable exam structure/version.
 - Complete diagnosis, adaptive plan, practice, simulation, and revision.
-- If essay correction is offered, use a declared rubric/version, criterion-level feedback, confidence, and explicit limitation that it is not an official grade.
-- Report progress by competency and target.
+- Essay feedback uses a declared rubric/version, criterion-level rationale, uncertainty, and clear non-official status.
+- Multi-target plans expose shared competencies, unique requirements, and schedule trade-offs.
 
 ### Academic
 - Configure institution/course/grade or semester/discipline context.
-- Ingest learner-provided material with page/source traceability and private-by-default access.
-- Identify topics and compare material coverage with learner-defined or institution-provided assessment requirements.
+- Ingest learner material with page/source traceability and private-by-default access.
+- Identify topics and compare material coverage with learner-defined or institution-provided requirements.
 - Build assessment-focused diagnosis and plan.
 - Complete practice, revision, and progress reporting.
 - Handle unreadable or ambiguous files without fabricating extracted facts.
+- Teacher/institution access to private learner materials is denied absent explicit authorization.
 
 ### Driving
 - Select jurisdiction, competent authority, and licensing category.
-- Present content with source, effective date, and freshness status.
+- Present content with source, effective date, version, and freshness status.
 - Distinguish current regulatory requirements from generic learning content.
 - Complete topic diagnosis, practice, simulated test, correction, and revision.
 - Demonstrate that stale or superseded regulatory content is not silently shown as current.
+- Explicitly disclose unsupported jurisdictions/categories.
 
 ### Professional
 - Select a supported certification or competency objective and applicable framework/version.
@@ -55,6 +60,29 @@ Every Workspace must support:
 - Map baseline evidence to competencies without claiming official certification.
 - Complete learning path, practice/assessment, revision, and progress report.
 - Distinguish AQENLY evidence from the certifying body's official result or credential.
+- Do not infer practical competence from multiple-choice evidence alone.
+
+## Cross-cutting release gates
+
+### Evidence and content
+- Every consequential requirement/fact has source/version/provenance and a freshness state.
+- Generated, adapted, licensed, official, and user-provided content are distinguishable.
+- Scoring, mastery, and readiness expose evidence coverage and uncertainty.
+- Defective or disputed items have a review/suspension path.
+
+### Privacy and authorization
+- User A cannot read, modify, export, or infer private data belonging to User B.
+- Institutional membership and Workspace selection do not grant implicit access.
+- Object storage, search, embeddings, caches, background jobs, exports, and analytics preserve the same access boundaries.
+- Retention, deletion, sharing revocation, and account recovery are tested.
+- Minor-user cohorts remain blocked until age-appropriate legal and product controls are approved.
+
+### Reliability and usability
+- Loading, empty, offline, permission-denied, partial-failure, and retry states are designed and tested.
+- Critical journeys work on supported mobile and desktop breakpoints.
+- Keyboard navigation, semantic labels, contrast, and assistive-technology behavior are tested against the accessibility target.
+- Long-running jobs are idempotent, cancellable where safe, observable, and recoverable.
+- AI-backed paths expose cost/latency telemetry and enforce server-side quotas.
 
 ## Shared acceptance evidence
 
@@ -72,3 +100,5 @@ For each Workspace release candidate, attach:
 ## Launch blocker conditions
 
 A Workspace is not launch-ready if its core journey relies on fabricated official data, cannot trace requirements to sources, has untested learner-data isolation, or cannot recover from failed ingestion/assessment/planning. A Workspace may disclose limited coverage, but must not imply broader coverage than is verified.
+
+No Workspace may be declared launch-ready solely because its route, dashboard, or screens exist. Completion requires evidence of a real end-to-end learner outcome.
