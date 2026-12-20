@@ -25,6 +25,8 @@ Workspace-specific behavior must be expressed through explicit configuration, do
 
 Separate source documents, extracted facts, normalized requirements, generated learning assets, and learner-specific records. Each needs provenance, versioning, and access policy.
 
+Tenancy and authorization must be designed across primary storage, object storage, background jobs, search, embeddings, caches, exports, analytics, and support tooling. See [Tenancy and Authorization](../foundation/TENANCY-AUTHORIZATION.md).
+
 ## Candidate technology direction
 
 Potential baseline: Next.js, React, TypeScript, PostgreSQL, object storage, and asynchronous workers. Supabase is a candidate backend platform, not an irrevocable decision. Evaluate portability, operational burden, security model, cost, data export, and local/CI testability before adoption.
@@ -41,6 +43,8 @@ AI calls should pass through an application-owned orchestration boundary. Persis
 - AI model routing and provider fallback;
 - backup, restore, RPO/RTO, and incident response;
 - cost and portability analysis.
+
+Use [Architecture Decision Framework](DECISION-FRAMEWORK.md) for evidence, options, ADRs, workload assumptions, and cost comparisons.
 
 ## Non-goals for the initial foundation
 
