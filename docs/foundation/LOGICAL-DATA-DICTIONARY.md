@@ -139,3 +139,17 @@ Before physical schema design, produce:
 - test fixtures for cross-user, cross-organization, and lifecycle cases.
 
 Do not treat this dictionary as permission to create migrations before those reviews.
+
+## Library and rights metadata concepts
+
+The conceptual data model must represent, without prescribing physical table names:
+- content origin class and asset owner;
+- rights holder/provider and source reference;
+- license/authorization record, version, evidence, audience, territory, effective dates, expiry, revocation, attribution, and review status;
+- operation-specific permissions (store, display, render, OCR, extract, index, embed, retrieve, external AI process, summarize, translate, adapt, generate exercises, excerpt, accessibility transform, cache, backup, institutional delivery);
+- asset, document version, page/segment, derivative, and lineage/provenance references;
+- entitlement decision and access session;
+- learner-owned annotations, bookmarks, and notes, separate from protected source content;
+- watermark issuance mapping and restricted security/audit events.
+
+A paid entitlement and a content license are independent authorization inputs; access is allowed only when both permit the requested operation. User-uploaded assets are private by default and are not shared catalog content. See [AQENLY Library & Content Intelligence](CONTENT-LIBRARY-AND-PROTECTED-DELIVERY.md).
