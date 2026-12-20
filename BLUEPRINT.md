@@ -111,7 +111,7 @@ Discovers and matches relevant examinations, admissions, certifications, and lea
 A contextual assistant aware of the active Workspace, objectives, learning history, materials, plan, assessments, revisions, and schedule. It can explain, recommend, and execute permitted actions. Require confirmation for consequential actions and maintain an audit trail.
 
 ### 5.8 Intelligence orchestration
-Use a provider-independent AI layer with task routing, model fallbacks, caching, structured outputs, evaluations, cost accounting, safety controls, and quotas. Do not bind core business logic to a single model vendor.
+Use a provider-independent, AQENLY-owned AI Gateway with task routing, model fallbacks, caching, structured outputs, evaluations, cost accounting, safety controls, and quotas. OpenRouter is the preferred aggregator and first adapter, not the owner of policy, canonical learner state, or authorization. Every model/provider endpoint must be explicitly allowlisted by task, data class, age cohort, geography, contractual eligibility, retention policy, and benchmark evidence. Unknown routes fail closed. See [OpenRouter AI Gateway](docs/foundation/OPENROUTER-AI-GATEWAY.md), [AI Orchestration](docs/foundation/AI-ORCHESTRATION-OPERATING-MODEL.md), and [AI Evaluation and Unit Economics](docs/foundation/AI-EVALUATION-AND-UNIT-ECONOMICS.md).
 
 ### 5.9 Domain and evidence boundaries
 

@@ -24,7 +24,16 @@ An API backend call does not automatically remove restrictions that apply to the
 
 This table is a screening decision, not a legal opinion. Terms may change, and provider product families can have distinct contractual regimes. Re-check exact terms immediately before procurement and launch.
 
+### OpenRouter aggregator (not a model provider)
+OpenRouter's published Terms of Service describe the service as an aggregator/proxy to third-party model APIs, require the customer to select and assess models for its use case, preserve applicable Model Provider Terms, and note that providers may restrict organizations, regions or users. Its published Terms and Privacy Policy also state an 18+ eligibility condition for use of its service. The scope of that age condition for a business API customer serving downstream learners is not sufficiently clear from the public materials reviewed. Treat OpenRouter as **contractually unresolved for minor-facing AQENLY use** until written clarification and DPA/legal review are complete. OpenRouter endpoint retention tiers (ZDR, Safety Retention, Retention and Training) do not replace review of the underlying provider or any enabled tool/subprocessor. See [OpenRouter Terms](https://openrouter.ai/terms/), [OpenRouter Privacy Policy](https://openrouter.ai/privacy/), and [OpenRouter FAQ](https://openrouter.ai/docs/faq).
+
 ## 3. Primary source record
+
+### OpenRouter
+- [Terms of Service](https://openrouter.ai/terms/): customer model-selection responsibility, Model Provider Terms, user/content license, prompt logging opt-in and service eligibility.
+- [Privacy Policy](https://openrouter.ai/privacy/): API payload and file handling, provider transmission, retention and transfer disclosures.
+- [FAQ](https://openrouter.ai/docs/faq): request metadata, prompt/completion logging defaults, provider data policies and retention tiers.
+- [Zero Data Retention documentation](https://openrouter.ai/docs/guides/features/zdr): ZDR, Safety Retention, Retention and Training distinctions and exceptions.
 
 ### OpenAI
 - [Under-18 guidance for API developers](https://developers.openai.com/api/docs/guides/safety-checks/under-18-api-guidance): additional safeguards for applications serving minors; special restriction concerning personal data of children under 13 or below applicable digital-consent age without Zero Data Retention.
@@ -81,6 +90,6 @@ No provider approval can be inherited by a different endpoint, model family, clo
 
 ## 7. Decision
 
-For the current AQENLY audience, retain provider-neutral orchestration. Treat OpenAI API and Anthropic API as conditional candidates for controlled evaluation after child-safety and legal gates are designed. Exclude Google Gemini API and Google Cloud Generative AI from minor-facing routes under the current published restrictions. Separately, obtain written Google clarification that the consumer-facing AQENLY SaaS model is permitted under the professional/business-purpose restriction before considering any adult-only route.
+For the current AQENLY audience, retain provider-neutral orchestration and use OpenRouter as the preferred aggregator architecture only. OpenRouter itself is a separate contractual gate, not a substitute for downstream provider eligibility. Treat OpenAI API and Anthropic API as conditional candidates for controlled evaluation after child-safety and legal gates are designed. Exclude Google Gemini API and Google Cloud Generative AI from minor-facing routes under the current published restrictions. Separately, obtain written Google clarification that the consumer-facing AQENLY SaaS model is permitted under the professional/business-purpose restriction before considering any adult-only route.
 
 Do not make a provider selection or send real learner/minor data to any provider as part of this documentation work.

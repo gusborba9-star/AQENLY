@@ -21,6 +21,7 @@
 | R-15 | Public launch lacks recovery, monitoring, or incident readiness | Critical | Release gate for backups, restore drills, observability, incident runbooks |
 | R-16 | Selected AI provider terms prohibit or constrain use in a platform likely to be accessed by minors | Critical | Provider-by-provider age/use eligibility review; written approval for ambiguous terms; enforce route deny rules; complete minor-safety and Brazilian legal review before processing learner data |
 | R-17 | AQENLY's likely access by children/adolescents triggers ECA Digital and LGPD obligations not reflected in product design | Critical | Feature-by-feature legal applicability matrix; privacy-by-default; age assurance minimization; guardian controls; AI safety review/disable controls; reporting/escalation; qualified Brazilian counsel sign-off before minor onboarding |
+| R-18 | OpenRouter or a selected model/provider endpoint is contractually ineligible for AQENLY's downstream minor-facing education product or data classes | Critical | Obtain written OpenRouter clarification and DPA; evaluate each downstream provider/model/endpoint and its terms; maintain route-level default-deny allowlist; do not send confidential/minor data before approval |
 
 ## Required follow-up
 

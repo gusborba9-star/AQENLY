@@ -48,6 +48,10 @@ const requiredFiles = [
   "docs/foundation/AI-ORCHESTRATION-OPERATING-MODEL.md",
   "docs/foundation/AI-PROVIDER-ELIGIBILITY-AND-MINOR-SAFETY.md",
   "docs/foundation/BRAZIL-DIGITAL-CHILD-PROTECTION.md",
+  "docs/foundation/OPENROUTER-AI-GATEWAY.md",
+  "docs/foundation/IDENTITY-GUARDIAN-OPERATING-MODEL.md",
+  "docs/foundation/AI-EVALUATION-AND-UNIT-ECONOMICS.md",
+  "docs/foundation/BUILD-READINESS-AND-FIRST-INCREMENT.md",
   "docs/foundation/AI-GOVERNANCE.md",
   "docs/foundation/DATA-GOVERNANCE.md",
   "docs/foundation/TENANCY-AUTHORIZATION.md",
@@ -59,6 +63,8 @@ const requiredFiles = [
   "docs/foundation/RISK-REGISTER.md",
   "docs/foundation/REPOSITORY-POLICY.md",
   "docs/architecture/README.md",
+  "docs/architecture/TECHNOLOGY-BASELINE-ADR.md",
+  "docs/architecture/ENVIRONMENT-AND-DELIVERY-TOPOLOGY.md",
   "docs/architecture/DECISION-FRAMEWORK.md",
   "docs/workspaces/README.md",
   "docs/workspaces/WORKSPACE-SPECIFICATION.md",
@@ -168,7 +174,11 @@ const requiredFoundationLinks = [
   "SEARCH-AND-RETRIEVAL-OPERATING-MODEL.md",
   "AI-ORCHESTRATION-OPERATING-MODEL.md",
   "AI-PROVIDER-ELIGIBILITY-AND-MINOR-SAFETY.md",
-  "BRAZIL-DIGITAL-CHILD-PROTECTION.md"
+  "BRAZIL-DIGITAL-CHILD-PROTECTION.md",
+  "OPENROUTER-AI-GATEWAY.md",
+  "IDENTITY-GUARDIAN-OPERATING-MODEL.md",
+  "AI-EVALUATION-AND-UNIT-ECONOMICS.md",
+  "BUILD-READINESS-AND-FIRST-INCREMENT.md"
 ];
 for (const spec of requiredFoundationLinks) {
   if (!foundationIndex.includes(spec)) errors.push(`Foundation index is missing required specification link: ${spec}`);
