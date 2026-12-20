@@ -26,14 +26,20 @@ Work:
 - establish design tokens, components, accessibility rules, and interaction patterns;
 - define source registry, content provenance, licensing review, and document pipeline;
 - define privacy, security, threat model, backup, and recovery requirements;
-- establish quality strategy, test pyramid, observability, and cost model.
+- establish quality strategy, test pyramid, observability, and cost model;
+- create requirements traceability and acceptance matrices for all five Workspaces;
+- define initial domain boundaries, evidence semantics, content-quality policy, AI governance, and public-repository policy;
+- establish a risk register with accountable owners and release-blocking mitigations.
 
 Exit criteria:
 - material architecture choices have ADRs and evidence;
 - core domain and data boundaries are reviewed;
 - launch journeys and acceptance criteria exist for all five Workspaces;
 - critical legal, privacy, content-rights, and cost risks have owners and mitigations;
-- no unresolved blocker is hidden behind a UI prototype.
+- no unresolved blocker is hidden behind a UI prototype;
+- all five Workspaces have documented end-to-end acceptance journeys;
+- critical domain, privacy, content-rights, AI-quality, and repository risks have explicit owners and mitigations;
+- the team has approved the minimum viable scope for the first implementation increment.
 
 ## Phase 1 — Shared learning core
 
@@ -66,6 +72,8 @@ Exit criteria:
 **Outcome:** each Workspace has a real, coherent workflow on the shared core.
 
 For each Workspace, deliver:
+
+All five Workspaces must be included in the initial public launch. Their feature depth can expand incrementally, but each must pass the shared minimum workflow and its Workspace-specific acceptance criteria in [the Launch Acceptance Matrix](docs/workspaces/ACCEPTANCE-MATRIX.md).
 - onboarding and objective configuration;
 - requirement/content model;
 - diagnostic or baseline assessment;
