@@ -135,3 +135,17 @@ Use synthetic data in CI and preview. Do not use production learner data for tes
 ## 7. Residual risk and release gate
 
 A threat model is not a certification. Before launch, assign likelihood/impact, owner, mitigation, verification evidence, and residual risk for each relevant threat. Any unresolved critical cross-tenant exposure, secret compromise, unsafe file execution, or unauthorized consequential AI action blocks release.
+
+### T-15 Protected-content redistribution and bulk extraction
+**Abuse:** an entitled user shares an original file or durable URL, automates page/segment requests, shares credentials, or redistributes a large collection to unauthorized recipients.
+
+**Controls:** private storage; no durable public original-file URL; server-side entitlement and rights checks for every delivery; short-lived scoped tokens; page/segment rate and concurrency limits; individualized privacy-preserving watermark; anomaly detection with graduated response; restricted audit and incident workflow; takedown/revocation support; negative tests for guessed IDs, token replay, direct API access, and cross-account access. Do not rely on hiding a download button.
+
+**Residual risk:** a user can photograph, screenshot, record, or manually reproduce content already rendered on their device. The product must not promise absolute prevention. Prioritize scalable redistribution and bulk extraction while preserving normal reading.
+
+### T-16 Rights misuse and unauthorized derivative processing
+**Abuse:** AQENLY displays, OCRs, indexes, sends to an AI provider, summarizes, translates, or generates exercises from content without the corresponding license/authorization; expired or revoked rights remain usable in caches or derivatives.
+
+**Controls:** rights metadata with operation-specific permissions and effective dates; preflight authorization for display and every derivative operation; provider/cohort eligibility checks; source/version lineage; cache/index/embedding deletion or invalidation on revocation; license expiry jobs and audit; human/legal review for ambiguous rights; separate user-uploaded/private content path. A public URL or user upload is not proof of commercial redistribution permission.
+
+**Release tests:** entitlement expiry, license expiry/revocation, takedown propagation, derivative disabling, cache/index invalidation, watermark traceability, and private-upload isolation.
