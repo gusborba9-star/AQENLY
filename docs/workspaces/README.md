@@ -2,7 +2,15 @@
 
 All five Workspaces are included in the product vision and share one learning-intelligence core. Each requires a complete domain-specific learner journey.
 
-See [Workspace Functional Contracts](WORKSPACE-SPECIFICATION.md) for shared state, goal, requirement, diagnostic, plan, activity, feedback, reporting, and recovery contracts, and [Launch Acceptance Matrix](ACCEPTANCE-MATRIX.md) for launch gates.
+## Detailed specifications
+
+- [AQENLY Exams](EXAMS-SPECIFICATION.md) — opportunity identity, authoritative sources, notice amendments, requirement maps, exam intelligence, and readiness.
+- [AQENLY Admissions](ADMISSIONS-SPECIFICATION.md) — ENEM/vestibular targets, competency frameworks, simulations, essays, and multi-target planning.
+- [AQENLY Academic](ACADEMIC-SPECIFICATION.md) — institution/course context, private materials, assessment calendar, extraction, and study workflows.
+- [AQENLY Driving](DRIVING-SPECIFICATION.md) — jurisdiction-aware rules, regulatory freshness, licensing categories, and simulations.
+- [AQENLY Professional](PROFESSIONAL-SPECIFICATION.md) — certification frameworks, competency evidence, renewal, and issuer-status boundaries.
+
+Cross-cutting contracts: [Workspace Functional Contracts](WORKSPACE-SPECIFICATION.md), [Launch Acceptance Matrix](ACCEPTANCE-MATRIX.md), [Tenancy and Authorization](../foundation/TENANCY-AUTHORIZATION.md), [Assessment Validation](../foundation/ASSESSMENT-VALIDATION.md), [Document Intelligence](../foundation/DOCUMENT-INTELLIGENCE.md), and [Data Governance](../foundation/DATA-GOVERNANCE.md).
 
 ## AQENLY Exams
 
