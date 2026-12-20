@@ -55,6 +55,9 @@ These IDs establish the first traceability anchors. They are not yet implementat
 | DATA-005 | Document derivatives remain traceable, access-controlled, and deletion-propagated across processing stages | Document Pipeline Operating Model; Data Governance | Derivative inventory, access isolation, and deletion propagation tests |
 | SEC-006 | Untrusted files are quarantined and parsed in isolated, resource-limited execution contexts | Document Pipeline Operating Model; Threat Model | Malicious-file, parser-isolation, and resource-exhaustion tests |
 | INT-004 | Document processing is idempotent, versioned, cancellable, observable, and recoverable without partial publication | Document Pipeline Operating Model; Domain Contracts and Events | Duplicate, cancellation, retry, replay, and partial-publication failure tests |
+| SEC-007 | Retrieval never exposes or signals unauthorized content across candidate generation, ranking, snippets, caches, citations, and model context | Search and Retrieval Operating Model; Authorization Matrix; Threat Model | Cross-principal/tenant leakage, side-channel, revocation, and cache-isolation tests |
+| DATA-006 | Every retrieved claim is traceable to an authorized source version and precise evidence locator | Search and Retrieval Operating Model; Document Intelligence | Claim-to-source citation precision and locator tests |
+| INT-005 | Index updates, rights changes, revocations, and deletions propagate without stale-content resurrection | Search and Retrieval Operating Model; Document Pipeline Operating Model | Update, tombstone, rebuild, restore, and deletion-propagation tests |
 
 ## 4. Requirement record
 
