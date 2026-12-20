@@ -19,3 +19,12 @@ All notable repository and product-definition changes are recorded here.
 - Added explicit end-to-end launch acceptance for all five Workspaces.
 - Added public-repository/IP policy and initial risk register.
 - Clarified that all five Workspaces must be available at initial public launch; breadth may be staged only if each minimum journey is real and validated.
+
+## 2026-12-20 — Build readiness and AI gateway foundation
+
+- Integrated the Brazil Digital Child Protection mapping after the latest documentation CI passed.
+- Added the technology baseline ADR and local-first environment topology.
+- Recorded OpenRouter as the preferred aggregator behind an AQENLY-owned AI Gateway, with route-level allowlisting and explicit contractual blockers for minor/confidential data.
+- Added identity/guardian boundaries, AI evaluation and unit-economics standards, and the first vertical-slice build contract.
+- Updated Blueprint, Roadmap, architecture and foundation indexes, and documentation validation requirements.
+- No application code, physical schema, migrations, external provider integration, paid infrastructure, or production deployment was created or authorized.
