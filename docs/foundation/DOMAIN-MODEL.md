@@ -129,3 +129,10 @@ Do not create production migrations until:
 - migration/rollback strategy is documented;
 - RLS or equivalent authorization tests are designed;
 - seed/reference-data ownership is clear.
+
+
+## 10. Library and content rights invariants
+
+The Source & Content domain owns content assets, origin classes, rights-holder/source references, licenses, permitted operations, audiences, territories, effective dates, revocation, versions, derivatives, and provenance. The Commercial domain owns subscription entitlements; access is granted only when both commercial entitlement and content-rights policy allow it. Neither a paid plan nor a user upload independently grants redistribution rights.
+
+Keep original assets, extracted text, page/segment renderings, OCR, embeddings, AI derivatives, and learner annotations as distinct artifacts with separate access, rights, and retention rules. User-uploaded material is private by default. It must not enter shared catalog/search/model contexts for other learners without a separately validated authorization and legal basis. Reading, annotation, and redistribution are separate permissions. See [AQENLY Library & Content Intelligence](CONTENT-LIBRARY-AND-PROTECTED-DELIVERY.md).
