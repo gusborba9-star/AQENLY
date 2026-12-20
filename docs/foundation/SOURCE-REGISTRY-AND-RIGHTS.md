@@ -122,3 +122,86 @@ Provide a contact and process for rights complaints, corrections, takedowns, and
 ## 10. Release gate
 
 No source-backed public fact or content asset is production-ready without an authority decision, rights state, provenance, freshness policy, and correction/takedown path. Unresolved commercial-use rights are a blocker for copying, storing, transforming, or redistributing protected material.
+
+## 11. Initial evidence review — Brazil public-examination discovery (20 December 2026)
+
+The following are **candidate source assessments**, not blanket legal approvals. Revalidate terms, API behavior, and coverage before operational rollout.
+
+### 11.1 Imprensa Nacional / INLABS
+
+Official portal: https://inlabs.in.gov.br/acessar.php  
+Automation repository: https://github.com/Imprensa-Nacional/inlabs  
+Official institution: https://www.gov.br/imprensanacional/pt-br
+
+Observed facts:
+- INLABS provides DOU publication content in XML and PDF as an experimental open-data format.
+- Its portal states daily availability from 10:00 Brasília time and warns that the XML format does not replace the certified publication.
+- The public automation repository states INLABS keeps the most recent four months available there; older collections require the Open Data portal.
+
+AQENLY treatment:
+- **Discovery/collection candidate:** yes, subject to access and use review.
+- **Authority for final legal/publication confirmation:** the certified official publication remains controlling.
+- **Potential use:** identify relevant acts, discover notices/amendments, retain source references and compare publication versions where permitted.
+- **Open question:** the reviewed pages do not, by themselves, settle all commercial storage, transformation, excerpt, redistribution, and retention rights for every content category. Record a rights decision before copying or republishing content.
+- **Operational limitation:** do not assume INLABS is a permanent historical archive; design for historical-data sources and official links.
+
+### 11.2 Querido Diário / Open Knowledge Brasil
+
+API documentation: https://docs.queridodiario.ok.org.br/pt-br/latest/utilizando/api-publica.html  
+Access/coverage levels: https://queridodiario.org.br/acesso  
+Terms: https://queridodiario.org.br/termos  
+Project: https://ok.org.br/projetos/querido-diario/
+
+Observed facts:
+- The project exposes a public API for searching municipal official gazettes.
+- Its documentation gives a reference rate of 60 requests per minute and asks consumers to use a low request rate to protect service stability.
+- The project describes CC BY 4.0 coverage for its available content, while noting that material may identify a different specific license.
+- Municipal coverage is uneven and classified into access levels; some municipalities have no source or unavailable/closed formats.
+
+AQENLY treatment:
+- **Discovery candidate:** strong for municipal-gazette discovery in supported territories.
+- **Rights candidate:** CC BY 4.0 where the specific material is covered and no exception overrides it; preserve attribution and license evidence.
+- **Not a national completeness guarantee:** use coverage levels per municipality; never infer absence of a notice from no API result.
+- **Collection method:** prefer documented API use, obey the published rate guidance, cache only as permitted, and preserve API/source provenance.
+- **Critical caution:** the API result is a discovery/processing path; verify the underlying official act and issuing authority before treating a fact as definitive.
+
+### 11.3 Radar Concursos — open dataset
+
+Dataset: https://radardeconcurso.com.br/dados  
+Terms: https://radardeconcurso.com.br/termos
+
+Observed facts:
+- The dataset page explicitly offers a CSV, data dictionary, declared coverage limits, and CC BY 4.0 licensing including commercial use with attribution.
+- The publisher states that its coverage is not the universe of Brazilian public examinations and identifies Cebraspe as its most complete series, with historical coverage from 2015.
+- Its terms distinguish reusable factual data from the publisher's own organization/presentation and prohibit high-volume automated scraping or republishing the site/acervo as a substitute.
+
+AQENLY treatment:
+- **Candidate for licensed discovery metadata:** yes, under the dataset-specific CC BY 4.0 terms and attribution conditions.
+- **Do not scrape/rehost the website or its full presentation:** use the published dataset, not automated extraction of the site.
+- **Coverage limitation:** treat as a supplementary discovery feed, not a national source of truth.
+- **Verification:** every opportunity and critical fact must be confirmed against the linked official notice/authority.
+- **Provenance:** store dataset version/retrieval date, attribution, source URL, and any downstream corrections.
+
+### 11.4 Examination boards and organizing bodies
+
+Candidate official portals include:
+- Cebraspe: https://www.cebraspe.org.br/
+- FGV Conhecimento: https://conhecimento.fgv.br/concursos
+- Vunesp: https://www.vunesp.com.br/
+- Fundação Carlos Chagas: https://www.concursosfcc.com.br/
+- Instituto AOCP: https://www.institutoaocp.org.br/
+- Fundação Cesgranrio: https://www.cesgranrio.org.br/
+- Quadrix: https://www.quadrix.org.br/
+
+These portals are high-value sources for discovering the board's own notices, schedules, results, and answer keys. Their content is not automatically licensed for AQENLY to reproduce. For each board, evaluate terms, copyright notices, automated access restrictions, downloadable materials, question/gabarito rights, and permitted linking/excerpting separately. Until rights are documented, prefer metadata and links to the official source over copying full documents or question text.
+
+### 11.5 Source status at this review
+
+| Source | Discovery value | Authority for current fact | Rights posture | Coverage caveat |
+|---|---|---|---|---|
+| INLABS | High for DOU acts | Official publication channel; certified publication controls | Manual rights review for commercial copying/derivatives | Recent window in INLABS; historical archive separate |
+| Querido Diário API | High for supported municipal gazettes | Verify issuing authority/original act | CC BY 4.0 where applicable; check item-specific exception | Municipality-level uneven coverage |
+| Radar Concursos CSV | High supplementary metadata | Not primary; verify official notice | CC BY 4.0 dataset with attribution | Not universe; Cebraspe depth is strongest |
+| Board portals | High for board-managed events | Strong for board's own publication | Manual rights review before reproduction | Board-specific, not national opportunity coverage |
+
+No connector above should be marked fully **Approved** for unrestricted commercial ingestion on the basis of this review alone. The source registry must capture the exact permitted operations and evidence before activation.
