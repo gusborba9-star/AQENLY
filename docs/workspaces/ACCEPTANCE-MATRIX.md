@@ -103,3 +103,21 @@ For each Workspace release candidate, attach:
 A Workspace is not launch-ready if its core journey relies on fabricated official data, cannot trace requirements to sources, has untested learner-data isolation, or cannot recover from failed ingestion/assessment/planning. A Workspace may disclose limited coverage, but must not imply broader coverage than is verified.
 
 No Workspace may be declared launch-ready solely because its route, dashboard, or screens exist. Completion requires evidence of a real end-to-end learner outcome.
+
+
+## AQENLY Library shared acceptance
+
+Where a Workspace exposes Library materials, its release candidate must also demonstrate:
+- asset origin, source, version, rights holder, license status, and permitted operations are visible to authorized operators;
+- only entitled users in the licensed audience can read protected assets;
+- original protected files and durable public URLs are not exposed;
+- private user uploads and annotations remain isolated from other learners and institutions;
+- reading, personal annotations, and redistribution are governed as separate permissions;
+- watermarking is individualized and traceable through restricted mappings without materially impairing reading;
+- direct API access, guessed identifiers, token replay, bulk extraction, and cross-user access are tested;
+- AI/OCR/indexing/summary/exercise operations are disabled when their rights are absent or expired;
+- license revocation and subscription expiry stop new access and invalidate active delivery within a defined objective;
+- accessibility, keyboard, screen-reader, zoom, and mobile reading paths are validated;
+- the Professor's material-based teaching is linked to source/version provenance; page views alone do not count as mastery evidence.
+
+Personal photographs/screenshots are documented as residual capture risk; release acceptance focuses on preventing easy file/link sharing and scalable unauthorized distribution, not on claiming perfect capture prevention.
