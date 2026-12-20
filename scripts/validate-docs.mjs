@@ -44,6 +44,7 @@ const requiredFiles = [
   "docs/foundation/CONTENT-QUALITY.md",
   "docs/foundation/DOCUMENT-INTELLIGENCE.md",
   "docs/foundation/DOCUMENT-PIPELINE-OPERATING-MODEL.md",
+  "docs/foundation/SEARCH-AND-RETRIEVAL-OPERATING-MODEL.md",
   "docs/foundation/AI-GOVERNANCE.md",
   "docs/foundation/DATA-GOVERNANCE.md",
   "docs/foundation/TENANCY-AUTHORIZATION.md",
@@ -67,23 +68,18 @@ const requiredFiles = [
 ];
 
 for (const relative of requiredFiles) {
-  if (!fs.existsSync(path.join(root, relative))) {
-    errors.push(`Missing required document: ${relative}`);
-  }
+  if (!fs.existsSync(path.join(root, relative))) errors.push(`Missing required document: ${relative}`);
 }
 
-// Validate local Markdown links. External URLs and page-only anchors are intentionally skipped.
 for (const file of markdownFiles) {
   const content = fs.readFileSync(file, "utf8");
   const relativeFile = path.relative(root, file);
   const linkPattern = /!?\[[^\]]*\]\(([^)]+)\)/g;
-
   for (const match of content.matchAll(linkPattern)) {
     let target = match[1].trim();
     target = target.replace(/^<([^>]+)>.*$/, "$1");
     target = target.split(/\s+["']/)[0].trim();
     if (!target || /^(https?:|mailto:|tel:|data:)/i.test(target) || target.startsWith("#")) continue;
-
     let decoded;
     try {
       decoded = decodeURIComponent(target.split("#")[0]);
@@ -101,7 +97,6 @@ for (const file of markdownFiles) {
   }
 }
 
-// Basic pattern checks are a guardrail, not a substitute for GitHub secret scanning or a dedicated scanner.
 const secretPatterns = [
   /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/,
   /\bAKIA[0-9A-Z]{16}\b/,
@@ -110,14 +105,11 @@ const secretPatterns = [
   /\bsk_live_[A-Za-z0-9]{16,}\b/,
   /\bwhsec_[A-Za-z0-9]{16,}\b/
 ];
-
 for (const file of textFiles) {
   const content = fs.readFileSync(file, "utf8");
   const relativeFile = path.relative(root, file);
   for (const pattern of secretPatterns) {
-    if (pattern.test(content)) {
-      errors.push(`Potential credential pattern in ${relativeFile}: ${pattern}`);
-    }
+    if (pattern.test(content)) errors.push(`Potential credential pattern in ${relativeFile}: ${pattern}`);
   }
 }
 
@@ -131,7 +123,6 @@ const requiredWorkspaces = [
   "AQENLY Driving",
   "AQENLY Professional"
 ];
-
 for (const workspace of requiredWorkspaces) {
   if (!blueprint.includes(workspace)) errors.push(`Blueprint is missing required Workspace: ${workspace}`);
 }
@@ -142,27 +133,26 @@ if (!blueprint.includes("initial public product launch")) {
 const workspaceIndex = fs.existsSync(path.join(root, "docs/workspaces/README.md"))
   ? fs.readFileSync(path.join(root, "docs/workspaces/README.md"), "utf8")
   : "";
-const requiredWorkspaceSpecs = [
+for (const spec of [
   "EXAMS-SPECIFICATION.md",
   "ADMISSIONS-SPECIFICATION.md",
   "ACADEMIC-SPECIFICATION.md",
   "DRIVING-SPECIFICATION.md",
   "PROFESSIONAL-SPECIFICATION.md"
-];
-for (const spec of requiredWorkspaceSpecs) {
+]) {
   if (!workspaceIndex.includes(spec)) errors.push(`Workspace index is missing detailed specification link: ${spec}`);
 }
 
 const foundationIndex = fs.existsSync(path.join(root, "docs/foundation/README.md"))
   ? fs.readFileSync(path.join(root, "docs/foundation/README.md"), "utf8")
   : "";
-const requiredFoundationLinks = [
+for (const spec of [
   "ENTITY-RELATIONSHIP-AND-OWNERSHIP.md",
   "AUTHORIZATION-MATRIX.md",
   "DOMAIN-CONTRACTS-AND-EVENTS.md",
-  "DOCUMENT-PIPELINE-OPERATING-MODEL.md"
-];
-for (const spec of requiredFoundationLinks) {
+  "DOCUMENT-PIPELINE-OPERATING-MODEL.md",
+  "SEARCH-AND-RETRIEVAL-OPERATING-MODEL.md"
+]) {
   if (!foundationIndex.includes(spec)) errors.push(`Foundation index is missing required specification link: ${spec}`);
 }
 
@@ -171,7 +161,6 @@ if (errors.length) {
   for (const error of errors) console.error(`- ${error}`);
   process.exit(1);
 }
-
 console.log(
   `AQENLY repository validation passed: ${markdownFiles.length} Markdown files and ${textFiles.length} text files checked; ${requiredFiles.length} required documents present.`
 );
