@@ -1,0 +1,33 @@
+name: Documentation validation
+
+on:
+  pull_request:
+    paths:
+      - "**/*.md"
+      - "scripts/validate-docs.mjs"
+      - ".github/workflows/docs-validation.yml"
+  push:
+    branches:
+      - main
+    paths:
+      - "**/*.md"
+      - "scripts/validate-docs.mjs"
+      - ".github/workflows/docs-validation.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: docs-validation-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate documentation
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Validate required documents, local links, Workspaces, and secret patterns
+        run: node scripts/validate-docs.mjs
