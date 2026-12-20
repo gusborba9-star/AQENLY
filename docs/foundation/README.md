@@ -15,7 +15,7 @@ These cross-cutting specifications govern all Workspaces and implementation doma
 - [Search and Retrieval Operating Model](SEARCH-AND-RETRIEVAL-OPERATING-MODEL.md) — corpus partitioning, authorization at retrieval, hybrid search, provenance, freshness, prompt-injection boundaries, and deletion propagation.
 - [Content Quality](CONTENT-QUALITY.md) — source rights, provenance, question lifecycle, corrections, and freshness.
 - [Source Registry and Rights](SOURCE-REGISTRY-AND-RIGHTS.md) — source authority, collection permissions, commercial-use decisions, connector lifecycle, and takedowns.
-- [AI Governance](AI-GOVERNANCE.md) — task boundaries, provider independence, validation, privacy, permissions, and cost.
+- [AI Governance](AI-GOVERNANCE.md) — task boundaries, provider independence, validation, privacy, permissions, and cost.\n- [AI Orchestration Operating Model](AI-ORCHESTRATION-OPERATING-MODEL.md) — task registry, risk tiers, model routing, context and memory, agent/tool boundaries, evaluation, observability, and unit economics.
 - [Data Governance](DATA-GOVERNANCE.md) — data inventory, purpose limitation, retention, deletion, minors, and aggregate-data safeguards.
 - [Threat Model](THREAT-MODEL.md) — assets, trust boundaries, abuse cases, required controls, and security release gates.
 - [Competitive Gap Register](COMPETITIVE-GAP-REGISTER.md) — evidence protocol, competitor findings, differentiation hypotheses, and outcome metrics.
