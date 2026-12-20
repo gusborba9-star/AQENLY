@@ -3,13 +3,16 @@
 These cross-cutting specifications govern all Workspaces and implementation domains.
 
 - [Domain Model](DOMAIN-MODEL.md) — ownership, conceptual entities, knowledge mapping, versioning, evidence, and lifecycle.
+- [Logical Data Dictionary](LOGICAL-DATA-DICTIONARY.md) — canonical concepts, field semantics, cross-domain invariants, and physical-schema gate.
 - [Learning Intelligence](INTELLIGENCE-SPECIFICATION.md) — diagnostics, mastery, planning, revision, readiness, and empirical evaluation.
 - [Assessment Validation](ASSESSMENT-VALIDATION.md) — item quality, assessment validity, uncertainty, mastery evidence, and readiness policy.
 - [Document Intelligence](DOCUMENT-INTELLIGENCE.md) — secure ingestion, traceable extraction, version reconciliation, and quality evaluation.
 - [Content Quality](CONTENT-QUALITY.md) — source rights, provenance, question lifecycle, corrections, and freshness.
+- [Source Registry and Rights](SOURCE-REGISTRY-AND-RIGHTS.md) — source authority, collection permissions, commercial-use decisions, connector lifecycle, and takedowns.
 - [AI Governance](AI-GOVERNANCE.md) — task boundaries, provider independence, validation, privacy, permissions, and cost.
 - [Data Governance](DATA-GOVERNANCE.md) — data inventory, purpose limitation, retention, deletion, minors, and aggregate-data safeguards.
 - [Tenancy and Authorization](TENANCY-AUTHORIZATION.md) — identity, ownership, memberships, scoped roles, sharing, and negative access tests.
+- [Threat Model](THREAT-MODEL.md) — assets, trust boundaries, abuse cases, required controls, and security release gates.
 - [Competitive Gap Register](COMPETITIVE-GAP-REGISTER.md) — evidence protocol, competitor findings, differentiation hypotheses, and outcome metrics.
 - [Delivery Governance](DELIVERY-GOVERNANCE.md) — readiness, definition of done, change control, and release progression.
 - [Requirements Traceability](REQUIREMENTS-TRACEABILITY.md) — stable IDs, acceptance criteria, and coverage reviews.
