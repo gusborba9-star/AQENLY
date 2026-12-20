@@ -178,3 +178,70 @@ These figures are time-window snapshots and may change. Do not infer causation, 
 5. **Make complexity optional.** Expert controls may exist, but the default experience should recommend one clear next action and expose detail progressively.
 6. **Treat source trust as a product feature.** Current official requirements, historical patterns, generated questions, licensed material, and user uploads must remain visibly distinct.
 7. **Research remains open.** This review does not cover all plans, mobile flows, all five Workspaces, or every adjacent competitor. Before freezing the Exams strategy, conduct scripted hands-on tests of the leading platforms and add TEC Concursos and at least one broader learning product as benchmarks.
+
+
+## 11. Supplemental competitor review — 20 December 2026
+
+This supplement expands the bounded review with current public product pages, official help/terms, and a small sample of public user discussions. It is not a hands-on product teardown, does not establish market share, and does not prove that unmentioned capabilities are absent.
+
+### 11.1 Comparative operating model
+
+| Product | Core delivery model evidenced publicly | AI role evidenced publicly | Strategic lesson for AQENLY |
+|---|---|---|---|
+| Qconcursos | Large question/course ecosystem, commented answer keys, syllabus X-ray, performance analytics, planner, error notebook, simulations, mentoring and exam-oriented guidance | AI-based study planner; Treinador QC analyzes study-cycle activity and recommends next steps; group-level product Avalia uses AI plus the question corpus to create assessments and teaching materials | Planning, performance analysis, error notebooks, recommendations, and AI are already present. AQENLY must outperform through evidence quality, continuous instruction, independent-transfer verification, and learner continuity. |
+| Gran Cursos | Teacher-led video/PDF/audio content, summaries/transcripts, study program, cycle manager, performance dashboard, simulations, review resources and course recommendations | AI-assisted course recommendations are documented; public help material also describes study management and performance analytics. The reviewed sources do not establish a complete autonomous AI teacher | Do not compete on sheer course volume. Make external materials usable inside an integrated learning process and demonstrate what the learner retained. |
+| Estratégia Concursos | Deep teacher-authored preparation materials, PDFs, video lessons, question system, strategic study trails, simulations and mentorship formats | Owlga's published terms describe a generative chatbot for product information, help-center navigation and contextual user questions. The reviewed public evidence does not establish it as a continuous pedagogical tutor | Teacher-led content and mentoring are strengths to respect. AQENLY can complement those materials and deliver persistent individualized instruction across providers. |
+| TEC Concursos | Question-centric product with extensive filtering, teacher/community comments, study guides, notebooks and discussion | Terms state AI is used to generate clearly identified question comments, complementary to teacher and community comments; availability is gradual and outputs may be inaccurate | Provenance and explicit distinction between human and AI content are mandatory. AI comments alone do not constitute a full teaching system. |
+| Estuda.com | ENEM/vestibular question bank, simulations with TRI, study plans, performance reports, essay practice/correction, video lessons and exam materials | Duda explains correct/incorrect answers and supports contextual chat; product materials also describe AI-assisted essay feedback and planning | Contextual explanation at the point of error is already a market feature. AQENLY needs diagnosis, adaptive intervention, delayed checks, and a persistent learner model beyond the question screen. |
+| Khan Academy / Khanmigo | Structured curriculum and mastery-based practice with progress levels, teacher visibility, and a tutor embedded in learning activities | Tutor uses guiding questions, hints and scaffolding; official materials describe adapting help before/after attempts and evaluating independent next-item correctness. Teacher tools include assignment recommendations and class snapshots | A true AI tutor is not an empty market category. Study its instructional scaffolding and independent-transfer measures. AQENLY's opportunity is to combine comparable pedagogical depth with source-backed, exam/certification-specific intelligence and a cross-Workspace Learning Passport. |
+| Duolingo | Structured lessons, spaced practice, progression, habit loops, and tightly designed interaction | Explain My Answer provides personalized feedback; Roleplay and Video Call support contextual conversation in supported languages/courses | Product design, feedback timing, low-friction repetition and habit formation matter as much as model capability. Avoid manipulative engagement; optimize durable learning. |
+
+### 11.2 Evidence and source URLs
+
+- Qconcursos plans and MethodQ: https://www.qconcursos.com/l/estude-para-concursos
+- Qconcursos free/paid feature guide: https://suporte.qconcursos.com/pt-BR/articles/12633533-guia-dos-planos-do-qconcursos
+- Qconcursos Treinador QC and mentoring offer: https://www.qconcursos.com/l/cupom-avancado
+- Qconcursos Avalia: https://avalia.qconcursos.com/sobre
+- Gran platform resources: https://grancursosonline.zendesk.com/hc/pt-br/articles/41111161185563-Quais-recursos-a-plataforma-do-Gran-oferece-para-potencializar-os-seus-estudos
+- Gran study manager: https://blog.grancursosonline.com.br/gran-gerenciador-de-estudos/
+- Estratégia Owlga terms: https://www.estrategiaconcursos.com.br/pagina/termos-de-uso-chatbot/
+- TEC platform tools: https://tecconcursos.zendesk.com/hc/pt-br/articles/48231250314523-Principais-ferramentas-do-Tec-Concursos
+- TEC AI terms: https://www.tecconcursos.com.br/termos-de-uso
+- Estuda.com platform: https://www.estuda.com/
+- Estuda Duda: https://estuda.com/duda-chat/
+- Khanmigo student tutor workflow: https://www.khanacademy.org/khan-for-educators/k4e-us-demo/xb78db74671c953a7%3Aget-to-know-khan-academy/xb78db74671c953a7%3Aexplore-the-student-experience/v/working-through-content
+- Khan Academy AI tutoring and independent learning research notes: https://blog.khanacademy.org/learning-in-the-open-what-ai-is-and-isnt-changing/
+- Khanmigo tutor/teacher tools: https://support.khanacademy.org/hc/en-us/articles/14799047733645-What-teacher-tools-are-available-on-Khanmigo
+- Duolingo Max features: https://www.duolingo.com/help/what-is-duolingo-max
+- Duolingo Explain My Answer: https://blog.duolingo.com/explain-my-answer-now-free/
+
+### 11.3 User-feedback signals and limits
+
+Public Reddit discussions from Brazilian exam-preparation communities show recurring, but non-representative, trade-offs: some learners combine one provider for theory/PDF/video with another for questions; TEC is praised by some for filters; Qconcursos by some for comments/community; and some users report frustration with interface, missing teacher comments, overly generic AI explanations, or dense/overwhelming course structures. Other users report positive experiences with the same products. These are anecdotes, not prevalence estimates or proof of product defects.
+
+Illustrative discussions:
+- https://www.reddit.com/r/concursospublicos/comments/1rdjugg/plataforma_de_quest%C3%B5es/
+- https://www.reddit.com/r/concursospublicos/comments/1rfdis2/indica%C3%A7%C3%A3o_de_plataforma_de_estudo/
+- https://www.reddit.com/r/concursospublicos/comments/1i88i9t/o_gran_%C3%A9_muito_bom/
+- https://www.reddit.com/r/concursospublicos/comments/1o7alug/s%C3%B3_eu_que_achei_o_gran_quest%C3%B5es_uma/
+
+Reclame Aqui snapshots for 01/06/2026–30/11/2026 report high response/solution rates alongside different consumer ratings and repurchase intentions for Qconcursos, Estratégia and Gran. These primarily measure customer-service complaint handling, not pedagogical efficacy. Use them to identify operational themes (access, billing, content/support complaints), not to rank learning outcomes:
+- https://www.reclameaqui.com.br/compare/qconcursos/estrategia-concursos/gran-concursos/
+- https://www.reclameaqui.com.br/empresa/gran-concursos/
+- https://www.reclameaqui.com.br/empresa/qconcursos/
+- https://www.reclameaqui.com.br/empresa/estrategia-concursos/
+
+### 11.4 Revised opportunity and competitive boundary
+
+The reviewed market already contains question banks, teacher-authored courses, study plans, simulations, performance analytics, AI explanations, AI recommendations, error notebooks, mentoring, and at least one serious AI tutoring model (Khanmigo). AQENLY must not claim these categories are unique or universally missing from competitors.
+
+The strategic opportunity is a stronger end-to-end operating model that connects:
+1. verified, versioned domain requirements and source-backed content;
+2. a longitudinal learner model with evidence, confidence and known gaps;
+3. a proactive Professor that selects and explains pedagogical interventions;
+4. practice and assessment with explicit provenance and quality controls;
+5. delayed retention and independent-transfer checks;
+6. adaptive planning and opportunity decisions;
+7. continuity across goals and Workspaces through the Learning Passport.
+
+No public-source review proves that competitors lack this complete combination. The claim remains a differentiation hypothesis until hands-on tests and learner research verify actual workflow gaps and willingness to pay. AQENLY should support users' existing course providers and materials rather than requiring immediate replacement.
