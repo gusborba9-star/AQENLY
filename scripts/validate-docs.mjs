@@ -46,6 +46,7 @@ const requiredFiles = [
   "docs/foundation/DOCUMENT-PIPELINE-OPERATING-MODEL.md",
   "docs/foundation/SEARCH-AND-RETRIEVAL-OPERATING-MODEL.md",
   "docs/foundation/AI-ORCHESTRATION-OPERATING-MODEL.md",
+  "docs/foundation/AI-PROVIDER-ELIGIBILITY-AND-MINOR-SAFETY.md",
   "docs/foundation/AI-GOVERNANCE.md",
   "docs/foundation/DATA-GOVERNANCE.md",
   "docs/foundation/TENANCY-AUTHORIZATION.md",
@@ -164,7 +165,8 @@ const requiredFoundationLinks = [
   "DOMAIN-CONTRACTS-AND-EVENTS.md",
   "DOCUMENT-PIPELINE-OPERATING-MODEL.md",
   "SEARCH-AND-RETRIEVAL-OPERATING-MODEL.md",
-  "AI-ORCHESTRATION-OPERATING-MODEL.md"
+  "AI-ORCHESTRATION-OPERATING-MODEL.md",
+  "AI-PROVIDER-ELIGIBILITY-AND-MINOR-SAFETY.md"
 ];
 for (const spec of requiredFoundationLinks) {
   if (!foundationIndex.includes(spec)) errors.push(`Foundation index is missing required specification link: ${spec}`);
