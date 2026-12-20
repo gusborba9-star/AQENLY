@@ -13,9 +13,9 @@ AQENLY is ready for **production release** only after all launch, legal, securit
 
 Build one complete end-to-end journey through shared core primitives, without making the architecture Exams-only:
 
-**AQENLY Academic — learner uploads one course syllabus or study material, confirms extracted structure, completes baseline diagnosis, receives a feasible plan, performs practice, reviews errors, and sees evidence-backed progress.**
+**AQENLY Academic — an adult university learner (18+) uploads one course syllabus or study material, confirms extracted structure, completes baseline diagnosis, receives a feasible plan, performs practice, reviews errors, and sees evidence-backed progress.**
 
-Why Academic first:
+Why Academic first (adult-only test cohort):
 - validates the universal document → knowledge structure → diagnosis → plan → practice → evidence loop;
 - uses learner-provided content and avoids depending on public-exam source coverage or commercial exam-paper licenses;
 - tests the hardest shared foundations (private documents, OCR/extraction provenance, learning evidence and planning);
@@ -40,7 +40,7 @@ Included:
 12. AI task metering, safety events and audit metadata where AI is used.
 
 Not included in first slice:
-- public minor onboarding;
+- public minor onboarding or any processing of child/adolescent personal data;
 - institutional guardian/educator dashboards;
 - payments/subscriptions;
 - marketplace;
