@@ -179,3 +179,12 @@ Before production implementation, resolve with ADRs and representative benchmark
 - cost envelope and gross-margin assumptions for each plan.
 
 No vendor or numeric threshold is selected by this document. This contract is not evidence that any model is accurate, safe, private, legally compliant, or production-ready.
+
+
+## 13. Provider eligibility and minor-serving deployments
+
+Provider/model routing must enforce contractual eligibility as a hard precondition, not as a soft ranking preference. Check the exact API product, endpoint, model feature, geography, end-user age cohort, and applicable terms version before a route is enabled. A technically available route is not necessarily contractually permitted.
+
+For minor-facing experiences, the provider approval record must include the child-safety measures and data controls required by the provider's published guidance and applicable law. Where a provider's terms prohibit use in applications likely to be accessed by minors, block the route for those experiences; an age gate on a single feature does not override broader application-level wording unless the provider confirms that interpretation in writing.
+
+See [AI Provider Eligibility and Minor Safety](AI-PROVIDER-ELIGIBILITY-AND-MINOR-SAFETY.md). This document is a dated screening baseline, not legal advice or a substitute for current contractual review.
