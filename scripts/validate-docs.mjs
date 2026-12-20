@@ -98,6 +98,7 @@ for (const file of markdownFiles) {
 }
 
 // Basic pattern checks are a guardrail, not a substitute for GitHub secret scanning or a dedicated scanner.
+// Required-file assertions intentionally protect the product's agreed pre-implementation contracts.
 const secretPatterns = [
   /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----/,
   /\bAKIA[0-9A-Z]{16}\b/,
