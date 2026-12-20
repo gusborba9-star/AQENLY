@@ -11,6 +11,7 @@ These cross-cutting specifications govern all Workspaces and implementation doma
 - [Learning Intelligence](INTELLIGENCE-SPECIFICATION.md) — diagnostics, mastery, planning, revision, readiness, and empirical evaluation.
 - [Assessment Validation](ASSESSMENT-VALIDATION.md) — item quality, assessment validity, uncertainty, mastery evidence, and readiness policy.
 - [Document Intelligence](DOCUMENT-INTELLIGENCE.md) — secure ingestion, traceable extraction, version reconciliation, and quality evaluation.
+- [Document Pipeline Operating Model](DOCUMENT-PIPELINE-OPERATING-MODEL.md) — document/run/asset lifecycles, isolated processing, validation gates, retries, deletion propagation, and operational evaluation.
 - [Content Quality](CONTENT-QUALITY.md) — source rights, provenance, question lifecycle, corrections, and freshness.
 - [Source Registry and Rights](SOURCE-REGISTRY-AND-RIGHTS.md) — source authority, collection permissions, commercial-use decisions, connector lifecycle, and takedowns.
 - [AI Governance](AI-GOVERNANCE.md) — task boundaries, provider independence, validation, privacy, permissions, and cost.
