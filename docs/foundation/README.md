@@ -17,7 +17,7 @@ These cross-cutting specifications govern all Workspaces and implementation doma
 - [Source Registry and Rights](SOURCE-REGISTRY-AND-RIGHTS.md) — source authority, collection permissions, commercial-use decisions, connector lifecycle, and takedowns.
 - [AI Governance](AI-GOVERNANCE.md) — task boundaries, provider independence, validation, privacy, permissions, and cost.
 - [AI Orchestration Operating Model](AI-ORCHESTRATION-OPERATING-MODEL.md) — task registry, risk tiers, model routing, context and memory, agent/tool boundaries, evaluation, observability, and unit economics.
-- [AI Provider Eligibility and Minor Safety](AI-PROVIDER-ELIGIBILITY-AND-MINOR-SAFETY.md) — contractual age eligibility, child-safety requirements, provider screening, and legal approval gates.
+- [AI Provider Eligibility and Minor Safety](AI-PROVIDER-ELIGIBILITY-AND-MINOR-SAFETY.md) — contractual age eligibility, child-safety requirements, provider screening, and legal approval gates.\n- [Brazil Digital Child Protection](BRAZIL-DIGITAL-CHILD-PROTECTION.md) — ECA Digital, LGPD Article 14, ANPD guidance, age assurance, parental controls, and minor-facing AI requirements.
 - [Data Governance](DATA-GOVERNANCE.md) — data inventory, purpose limitation, retention, deletion, minors, and aggregate-data safeguards.
 - [Threat Model](THREAT-MODEL.md) — assets, trust boundaries, abuse cases, required controls, and security release gates.
 - [Competitive Gap Register](COMPETITIVE-GAP-REGISTER.md) — evidence protocol, competitor findings, differentiation hypotheses, and outcome metrics.
