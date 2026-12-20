@@ -25,7 +25,9 @@ Workspace-specific behavior must be expressed through explicit configuration, do
 
 Separate source documents, extracted facts, normalized requirements, generated learning assets, and learner-specific records. Each needs provenance, versioning, and access policy.
 
-Tenancy and authorization must be designed across primary storage, object storage, background jobs, search, embeddings, caches, exports, analytics, and support tooling. See [Tenancy and Authorization](../foundation/TENANCY-AUTHORIZATION.md).
+Tenancy and authorization must be designed across primary storage, object storage, background jobs, search, embeddings, caches, exports, analytics, and support tooling. See [Tenancy and Authorization](../foundation/TENANCY-AUTHORIZATION.md) and [Threat Model](../foundation/THREAT-MODEL.md).
+
+The canonical concepts and relationships are documented in the [Logical Data Dictionary](../foundation/LOGICAL-DATA-DICTIONARY.md). It is not a physical schema.
 
 ## Candidate technology direction
 
@@ -42,7 +44,8 @@ AI calls should pass through an application-owned orchestration boundary. Persis
 - search and vector retrieval evaluation;
 - AI model routing and provider fallback;
 - backup, restore, RPO/RTO, and incident response;
-- cost and portability analysis.
+- cost and portability analysis;
+- source rights, connector failure, and takedown behavior.
 
 Use [Architecture Decision Framework](DECISION-FRAMEWORK.md) for evidence, options, ADRs, workload assumptions, and cost comparisons.
 
