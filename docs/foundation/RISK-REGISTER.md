@@ -18,7 +18,8 @@
 | R-12 | Vendor lock-in or operational complexity impairs delivery | Medium/High | Modular boundaries, portability review, avoid premature microservices |
 | R-13 | Weak item quality undermines diagnostics and mastery | High | Question lifecycle, provenance, calibration, reporting and correction |
 | R-14 | Plans overfit to estimated study time or unrealistic schedules | Medium/High | Feasibility checks, learner feedback, scenario disclosure |
-| R-15 | Public launch lacks recovery, monitoring, or incident readiness | Critical | Release gate for backups, restore drills, observability, incident runbooks |\n| R-16 | Selected AI provider terms prohibit or constrain use in a platform likely to be accessed by minors | Critical | Provider-by-provider age/use eligibility review; written approval for ambiguous terms; enforce route deny rules; complete minor-safety and Brazilian legal review before processing learner data |
+| R-15 | Public launch lacks recovery, monitoring, or incident readiness | Critical | Release gate for backups, restore drills, observability, incident runbooks |
+| R-16 | Selected AI provider terms prohibit or constrain use in a platform likely to be accessed by minors | Critical | Provider-by-provider age/use eligibility review; written approval for ambiguous terms; enforce route deny rules; complete minor-safety and Brazilian legal review before processing learner data |
 
 ## Required follow-up
 
