@@ -43,6 +43,10 @@ Backups require a documented expiry and restore procedure that reapplies deletio
 
 Before accepting minors, determine age-assurance approach, applicable legal bases, guardian/educator roles, age-appropriate notices, profiling limits, targeted advertising restrictions, safety escalation, and retention. Do not assume a generic adult consumer flow is adequate for school use.
 
+For Brazil, assess the ECA Digital (Lei nº 15.211/2025, in force from 17 March 2026) and LGPD Article 14. AQENLY should be designed on the presumption that school/admissions experiences are likely to be accessed by minors, subject to counsel's feature-specific applicability analysis and Article 39 proportionality. Maintain a per-purpose legal-basis and best-interest assessment; do not assume parental consent is the sole legal basis for every child/adolescent processing activity. If consent is the basis for processing children's data, implement specific, prominent, verifiable parental/legal-guardian consent.
+
+Map privacy-by-default, age-appropriate content, risk management, anti-compulsive-use controls, privacy-preserving age assurance, parental supervision, AI feature reviews/disable controls, reporting, escalation, and applicable retention duties. See [Brazil Digital Child Protection](BRAZIL-DIGITAL-CHILD-PROTECTION.md).
+
 ## 6. AI and third-party processing
 
 Maintain a processor/model registry with data categories, region, retention, training use, subprocessors, security terms, and opt-out controls. Send the minimum necessary context to each model. Redact or tokenize identifiers where feasible. Avoid logging raw prompts or documents by default; retain diagnostic metadata and carefully controlled samples only when justified.

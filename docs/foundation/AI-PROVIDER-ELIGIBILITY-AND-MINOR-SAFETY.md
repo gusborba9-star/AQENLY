@@ -59,7 +59,7 @@ A generic content filter or an age checkbox is not a child-safety program. The d
 
 ## 5. Brazil-specific legal review
 
-Before any minor cohort is enabled, obtain qualified Brazilian legal/privacy review covering LGPD, the best-interest principle, child/adolescent data processing, guardian consent where applicable, school/institution processing roles, international data transfers, retention, profiling, and applicable child/adolescent online-safety rules.
+Before any minor cohort is enabled, obtain qualified Brazilian legal/privacy review covering LGPD, the best-interest principle, child/adolescent data processing, guardian consent where applicable, school/institution processing roles, international data transfers, retention, profiling, and applicable child/adolescent online-safety rules. The [Brazil Digital Child Protection](BRAZIL-DIGITAL-CHILD-PROTECTION.md) specification maps Lei nº 15.211/2025 (ECA Digital), LGPD Article 14, and ANPD Enunciado nº 1/2023 to product requirements.
 
 Do not assume that the US COPPA threshold of 13 defines the Brazilian age/consent threshold. Provider-specific under-13 clauses and Brazilian legal requirements are separate controls; the stricter applicable constraint governs the route.
 
