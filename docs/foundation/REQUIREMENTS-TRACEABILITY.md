@@ -20,7 +20,32 @@ Use stable IDs:
 
 IDs must not be reused. Retired requirements remain traceable with status and rationale.
 
-## 3. Requirement record
+## 3. Initial baseline requirement register
+
+These IDs establish the first traceability anchors. They are not yet implementation tickets; each must be decomposed into owned implementation tasks and automated/manual tests.
+
+| ID | Requirement | Primary specification | Initial acceptance evidence |
+|---|---|---|---|
+| STR-001 | Five Workspaces available at initial public launch over one shared core | BLUEPRINT.md; Workspace acceptance matrix | Five complete end-to-end journeys |
+| PRD-001 | Goal → requirement → diagnosis → plan → practice → feedback → revision → progress lifecycle | Workspace Functional Contracts | Journey test for each Workspace |
+| PRD-002 | Explainable plan recalibration and feasibility disclosure | Learning Intelligence | Plan version diff, rationale, infeasible schedule tests |
+| PRD-003 | Cross-goal learner memory without assumed competency equivalence | Domain Model; Logical Data Dictionary | Mapping and transfer diagnostic tests |
+| WS-EXM-001 | Versioned opportunity, role, notice, and amendment intelligence | Exams Specification | Source verification and amendment impact tests |
+| WS-ADM-001 | Versioned admissions target, competency blueprint, and essay rubric feedback | Admissions Specification | Blueprint mapping and rubric tests |
+| WS-ACA-001 | Private academic material ingestion and assessment-calendar workflow | Academic Specification | Source traceability and sharing-denial tests |
+| WS-DRV-001 | Jurisdiction-aware regulatory learning with freshness and supersession | Driving Specification | Stale/future-effective regulation tests |
+| WS-PRO-001 | Versioned certification framework and competency evidence | Professional Specification | Practical-vs-knowledge and issuer-status tests |
+| DATA-001 | Every extracted requirement/fact traceable to source version and source span | Document Intelligence | Field-level provenance tests |
+| DATA-002 | Data deletion/revocation propagates to derivatives and retrieval systems | Data Governance | Deletion propagation test suite |
+| SEC-001 | Deny-by-default user and tenant authorization across all data surfaces | Tenancy and Authorization; Threat Model | Cross-user/tenant negative test suite |
+| SEC-002 | Untrusted documents/retrieval cannot authorize tools or expose secrets | Threat Model; AI Governance | Prompt-injection and tool-abuse suite |
+| AI-001 | AI outputs validated and versioned before becoming canonical state | AI Governance | Schema, evaluation, and regression tests |
+| AI-002 | Mastery/readiness expose evidence, uncertainty, and limitations | Assessment Validation | Calibration and insufficient-evidence tests |
+| NFR-001 | Critical journeys are accessible and responsive | Design System; Acceptance Matrix | Accessibility and breakpoint evidence |
+| NFR-002 | AI/document operations have budgets, quotas, observability, and recoverable failure states | AI Governance; Document Intelligence | Cost/latency, retry, idempotency, and quota tests |
+| DATA-003 | No source content is collected or commercially reused without documented rights | Source Registry and Rights | Approved source register and rights audit |
+
+## 4. Requirement record
 
 Each requirement must include:
 - ID, title, status, priority;
@@ -37,7 +62,7 @@ Each requirement must include:
 - telemetry and cost impact;
 - owner and review date.
 
-## 4. Acceptance criteria format
+## 5. Acceptance criteria format
 
 Prefer observable statements:
 - Given a defined context,
@@ -47,7 +72,7 @@ Prefer observable statements:
 
 Avoid subjective criteria such as "fast", "intelligent", "accurate", "premium", or "easy" unless paired with a measurement, evaluation method, or explicit review rubric.
 
-## 5. Non-functional requirement families
+## 6. Non-functional requirement families
 
 At minimum:
 - security and authorization;
@@ -62,7 +87,7 @@ At minimum:
 
 Set numeric service-level targets only after workload assumptions and user expectations are measured. Do not invent arbitrary targets and then call them validated.
 
-## 6. Coverage reviews
+## 7. Coverage reviews
 
 At each phase gate:
 - identify Blueprint requirements with no product requirement;
