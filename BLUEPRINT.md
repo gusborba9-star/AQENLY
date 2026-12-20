@@ -292,3 +292,11 @@ The following remain explicit validation items, not settled facts:
 - data retention and minor-user policy details.
 
 Changes to this Blueprint require a documented rationale and, where material, an Architecture/Product Decision Record.
+
+## 13. AQENLY Library & Content Intelligence
+
+AQENLY Library is the controlled in-platform environment for authorized study materials. It connects a Protected Reader to Material Intelligence and the AQENLY Professor so that licensed or otherwise authorized content can become source-grounded explanations, practice, assessment, and revision. It is a strategic learning capability, not merely a PDF repository.
+
+The product must distinguish AQENLY-owned/commissioned, third-party licensed, official/public-source, user-uploaded personal, and AQENLY-generated derivative content. User uploads are private by default and must not be redistributed or reused for other learners without separate authorization. Every asset requires rights/provenance metadata and operation-specific permissions.
+
+The Protected Reader prioritizes preventing direct-file and bulk redistribution: private storage, server-side entitlement checks, short-lived scoped delivery, page/segment rendering, individualized watermarking, extraction-abuse controls, audit, and revocation. AQENLY does not promise to prevent every personal photograph or screenshot; the principal threat is scalable unauthorized distribution. Reading, personal annotations, and redistribution are separate rights. See [AQENLY Library & Content Intelligence](docs/foundation/CONTENT-LIBRARY-AND-PROTECTED-DELIVERY.md) for the complete policy, architecture, rights matrix, acceptance criteria, and phased delivery.
