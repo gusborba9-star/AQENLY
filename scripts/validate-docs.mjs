@@ -8,7 +8,7 @@ const textFiles = [];
 const textExtensions = new Set([
   ".md", ".js", ".mjs", ".cjs", ".ts", ".tsx", ".jsx",
   ".json", ".yml", ".yaml", ".toml", ".sql", ".sh",
-  ".env", ".txt", ".example"
+  ".env", ".txt", ".example", ".pem", ".key", ".crt"
 ]);
 
 function walk(directory) {
@@ -22,7 +22,7 @@ function walk(directory) {
     if (!entry.isFile()) continue;
     const extension = path.extname(entry.name).toLowerCase();
     if (extension === ".md") markdownFiles.push(absolute);
-    if (textExtensions.has(extension) || entry.name === ".env") textFiles.push(absolute);
+    if (textExtensions.has(extension) || entry.name.startsWith(".env")) textFiles.push(absolute);
   }
 }
 
