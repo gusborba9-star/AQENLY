@@ -52,6 +52,9 @@ These IDs establish the first traceability anchors. They are not yet implementat
 | NFR-001 | Critical journeys are accessible and responsive | Design System; Acceptance Matrix | Accessibility and breakpoint evidence |
 | NFR-002 | AI/document operations have budgets, quotas, observability, and recoverable failure states | AI Governance; Document Intelligence | Cost/latency, retry, idempotency, and quota tests |
 | DATA-003 | No source content is collected or commercially reused without documented rights | Source Registry and Rights | Approved source register and rights audit |
+| DATA-005 | Document derivatives remain traceable, access-controlled, and deletion-propagated across processing stages | Document Pipeline Operating Model; Data Governance | Derivative inventory, access isolation, and deletion propagation tests |
+| SEC-006 | Untrusted files are quarantined and parsed in isolated, resource-limited execution contexts | Document Pipeline Operating Model; Threat Model | Malicious-file, parser-isolation, and resource-exhaustion tests |
+| INT-004 | Document processing is idempotent, versioned, cancellable, observable, and recoverable without partial publication | Document Pipeline Operating Model; Domain Contracts and Events | Duplicate, cancellation, retry, replay, and partial-publication failure tests |
 
 ## 4. Requirement record
 

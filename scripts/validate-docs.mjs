@@ -43,6 +43,7 @@ const requiredFiles = [
   "docs/foundation/ASSESSMENT-VALIDATION.md",
   "docs/foundation/CONTENT-QUALITY.md",
   "docs/foundation/DOCUMENT-INTELLIGENCE.md",
+  "docs/foundation/DOCUMENT-PIPELINE-OPERATING-MODEL.md",
   "docs/foundation/AI-GOVERNANCE.md",
   "docs/foundation/DATA-GOVERNANCE.md",
   "docs/foundation/TENANCY-AUTHORIZATION.md",
@@ -158,7 +159,8 @@ const foundationIndex = fs.existsSync(path.join(root, "docs/foundation/README.md
 const requiredFoundationLinks = [
   "ENTITY-RELATIONSHIP-AND-OWNERSHIP.md",
   "AUTHORIZATION-MATRIX.md",
-  "DOMAIN-CONTRACTS-AND-EVENTS.md"
+  "DOMAIN-CONTRACTS-AND-EVENTS.md",
+  "DOCUMENT-PIPELINE-OPERATING-MODEL.md"
 ];
 for (const spec of requiredFoundationLinks) {
   if (!foundationIndex.includes(spec)) errors.push(`Foundation index is missing required specification link: ${spec}`);
