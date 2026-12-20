@@ -2,6 +2,8 @@
 
 All five Workspaces are included in the product vision and share one learning-intelligence core. Each requires a complete domain-specific learner journey.
 
+See [Workspace Functional Contracts](WORKSPACE-SPECIFICATION.md) for shared state, goal, requirement, diagnostic, plan, activity, feedback, reporting, and recovery contracts, and [Launch Acceptance Matrix](ACCEPTANCE-MATRIX.md) for launch gates.
+
 ## AQENLY Exams
 
 Scope: public examination discovery, notice and amendment intelligence, institution/role requirements, exam-board context, prior exams, diagnostics, adaptive plans, practice, simulations, revision, error notebook, and readiness reporting.
