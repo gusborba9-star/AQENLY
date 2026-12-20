@@ -56,19 +56,23 @@ No production deployment, paid infrastructure provisioning, destructive migratio
 - [Changelog](CHANGELOG.md)
 - [Documentation index](docs/README.md)
 - [Architecture](docs/architecture/README.md)
+- [Technology baseline ADR](docs/architecture/TECHNOLOGY-BASELINE-ADR.md)
+- [Environment and delivery topology](docs/architecture/ENVIRONMENT-AND-DELIVERY-TOPOLOGY.md)
 - [Product](docs/product/README.md)
 - [Workspaces](docs/workspaces/README.md)
 - [Design system](docs/design-system/README.md)
 - [Security and privacy](docs/security/README.md)
 - [Decision records](docs/decisions/README.md)
 - [Foundation specifications](docs/foundation/)
+- [OpenRouter AI Gateway](docs/foundation/OPENROUTER-AI-GATEWAY.md)
+- [Build readiness and first increment](docs/foundation/BUILD-READINESS-AND-FIRST-INCREMENT.md)
 - [Workspace launch acceptance matrix](docs/workspaces/ACCEPTANCE-MATRIX.md)
 - [Contributing](CONTRIBUTING.md)
 - [Public repository policy](docs/foundation/REPOSITORY-POLICY.md)
 
 ## Current status
 
-The repository is being established. Product strategy and initial architecture are documented before application implementation. Proposed technical choices remain hypotheses until validated through architecture review, prototypes, cost analysis, and explicit decisions.
+The strategic and cross-cutting specification baseline is consolidated. The repository contains no application code, physical database schema, migrations, external AI integration, hosted project or production deployment yet. The next authorized engineering stage is a local-first implementation spike and first vertical slice. The proposed technology baseline and provider choices remain subject to their documented validation and legal gates.
 
 ## Brand
 
